@@ -2,7 +2,11 @@
   {
     "slug": "estonia",
     "isoNumeric": "233",
-    "name": { "it": "Estonia", "fr": "Estonie", "en": "Estonia" },
+    "name": {
+      "it": "Estonia",
+      "fr": "Estonie",
+      "en": "Estonia"
+    },
     "intro": {
       "it": "Foreste, mare del Nord e città medievali: il primo capitolo del mio taccuino.",
       "fr": "Forêts, mer Baltique et villes médiévales : le premier chapitre de mon carnet.",
@@ -11,7 +15,11 @@
     "cities": [
       {
         "slug": "tallinn",
-        "name": { "it": "Tallinn", "fr": "Tallinn", "en": "Tallinn" },
+        "name": {
+          "it": "Tallinn",
+          "fr": "Tallinn",
+          "en": "Tallinn"
+        },
         "lat": 59.437,
         "lon": 24.7536,
         "year": "2024",
@@ -23,7 +31,11 @@
         "places": [
           {
             "slug": "centro-storico",
-            "name": { "it": "Il centro storico", "fr": "La vieille ville", "en": "The Old Town" },
+            "name": {
+              "it": "Il centro storico",
+              "fr": "La vieille ville",
+              "en": "The Old Town"
+            },
             "date": "12.06.2024",
             "image": "",
             "story": {
@@ -40,7 +52,11 @@
   {
     "slug": "francia",
     "isoNumeric": "250",
-    "name": { "it": "Francia", "fr": "France", "en": "France" },
+    "name": {
+      "it": "Francia",
+      "fr": "France",
+      "en": "France"
+    },
     "intro": {
       "it": "Caffè, boulevard e luce dorata sui tetti di zinco.",
       "fr": "Cafés, boulevards et lumière dorée sur les toits en zinc.",
@@ -49,7 +65,11 @@
     "cities": [
       {
         "slug": "parigi",
-        "name": { "it": "Parigi", "fr": "Paris", "en": "Paris" },
+        "name": {
+          "it": "Parigi",
+          "fr": "Paris",
+          "en": "Paris"
+        },
         "lat": 48.8566,
         "lon": 2.3522,
         "year": "2024",
@@ -61,7 +81,11 @@
         "places": [
           {
             "slug": "montmartre",
-            "name": { "it": "Montmartre", "fr": "Montmartre", "en": "Montmartre" },
+            "name": {
+              "it": "Montmartre",
+              "fr": "Montmartre",
+              "en": "Montmartre"
+            },
             "date": "03.09.2024",
             "image": "",
             "story": {
@@ -78,7 +102,11 @@
   {
     "slug": "canada",
     "isoNumeric": "124",
-    "name": { "it": "Canada", "fr": "Canada", "en": "Canada" },
+    "name": {
+      "it": "Canada",
+      "fr": "Canada",
+      "en": "Canada"
+    },
     "intro": {
       "it": "Grandi spazi, aceri rossi e un angolo d'Europa oltreoceano.",
       "fr": "Grands espaces, érables rouges et un coin d'Europe outre-Atlantique.",
@@ -87,7 +115,11 @@
     "cities": [
       {
         "slug": "quebec",
-        "name": { "it": "Québec", "fr": "Québec", "en": "Québec" },
+        "name": {
+          "it": "Québec",
+          "fr": "Québec",
+          "en": "Québec"
+        },
         "lat": 46.8139,
         "lon": -71.208,
         "year": "2025",
@@ -99,7 +131,11 @@
         "places": [
           {
             "slug": "vieux-quebec",
-            "name": { "it": "Vieux-Québec", "fr": "Vieux-Québec", "en": "Old Québec" },
+            "name": {
+              "it": "Vieux-Québec",
+              "fr": "Vieux-Québec",
+              "en": "Old Québec"
+            },
             "date": "18.10.2025",
             "image": "",
             "story": {
@@ -116,7 +152,11 @@
   {
     "slug": "repubblica-ceca",
     "isoNumeric": "203",
-    "name": { "it": "Repubblica Ceca", "fr": "République tchèque", "en": "Czech Republic" },
+    "name": {
+      "it": "Cechia",
+      "fr": "Tchéquie",
+      "en": "Czechia"
+    },
     "intro": {
       "it": "Cento torri, ponti di pietra e storie sussurrate.",
       "fr": "Cent tours, des ponts de pierre et des histoires chuchotées.",
@@ -125,7 +165,11 @@
     "cities": [
       {
         "slug": "praga",
-        "name": { "it": "Praga", "fr": "Prague", "en": "Prague" },
+        "name": {
+          "it": "Praga",
+          "fr": "Prague",
+          "en": "Prague"
+        },
         "lat": 50.0755,
         "lon": 14.4378,
         "year": "2025",
@@ -137,7 +181,11 @@
         "places": [
           {
             "slug": "ponte-carlo",
-            "name": { "it": "Il Ponte Carlo", "fr": "Le pont Charles", "en": "Charles Bridge" },
+            "name": {
+              "it": "Il Ponte Carlo",
+              "fr": "Le pont Charles",
+              "en": "Charles Bridge"
+            },
             "date": "21.04.2025",
             "image": "",
             "story": {
@@ -154,7 +202,11 @@
   {
     "slug": "ungheria",
     "isoNumeric": "348",
-    "name": { "it": "Ungheria", "fr": "Hongrie", "en": "Hungary" },
+    "name": {
+      "it": "Ungheria",
+      "fr": "Hongrie",
+      "en": "Hungary"
+    },
     "intro": {
       "it": "Architettura elegante, acque termali e ponti sul Danubio.",
       "fr": "Une architecture élégante, des eaux thermales et des ponts sur le Danube.",
@@ -163,7 +215,11 @@
     "cities": [
       {
         "slug": "budapest",
-        "name": { "it": "Budapest", "fr": "Budapest", "en": "Budapest" },
+        "name": {
+          "it": "Budapest",
+          "fr": "Budapest",
+          "en": "Budapest"
+        },
         "lat": 47.4979,
         "lon": 19.0402,
         "year": "2025",
@@ -175,5 +231,245 @@
         "places": []
       }
     ]
+  },
+  {
+    "slug": "romania",
+    "isoNumeric": "642",
+    "name": {
+      "it": "Romania",
+      "fr": "Roumanie",
+      "en": "Romania"
+    },
+    "intro": {
+      "it": "Castelli, montagne e paesaggi leggendari nel cuore della Transilvania.",
+      "fr": "Châteaux, montagnes et paysages légendaires au cœur de la Transylvanie.",
+      "en": "Castles, mountains and legendary landscapes in the heart of Transylvania."
+    },
+    "cities": []
+  },
+  {
+    "slug": "germany",
+    "isoNumeric": "276",
+    "name": {
+      "it": "Germania",
+      "fr": "Allemagne",
+      "en": "Germany"
+    },
+    "intro": {
+      "it": "Città vivaci, foreste e tradizioni tra regioni diverse.",
+      "fr": "Villes animées, forêts et traditions au fil de régions variées.",
+      "en": "Lively cities, forests and traditions across diverse regions."
+    },
+    "cities": []
+  },
+  {
+    "slug": "slovakia",
+    "isoNumeric": "703",
+    "name": {
+      "it": "Slovacchia",
+      "fr": "Slovaquie",
+      "en": "Slovakia"
+    },
+    "intro": {
+      "it": "Montagne, borghi storici e castelli tra i Carpazi.",
+      "fr": "Montagnes, villages historiques et châteaux au cœur des Carpates.",
+      "en": "Mountains, historic towns and castles in the heart of the Carpathians."
+    },
+    "cities": []
+  },
+  {
+    "slug": "norway",
+    "isoNumeric": "578",
+    "name": {
+      "it": "Norvegia",
+      "fr": "Norvège",
+      "en": "Norway"
+    },
+    "intro": {
+      "it": "Fiordi profondi, montagne maestose e luce nordica.",
+      "fr": "Fjords profonds, montagnes majestueuses et lumière nordique.",
+      "en": "Deep fjords, majestic mountains and Nordic light."
+    },
+    "cities": []
+  },
+  {
+    "slug": "finland",
+    "isoNumeric": "246",
+    "name": {
+      "it": "Finlandia",
+      "fr": "Finlande",
+      "en": "Finland"
+    },
+    "intro": {
+      "it": "Laghi, forêts silenzieuses et horizons del Grande Nord.",
+      "fr": "Lacs, forêts silencieuses et horizons du Grand Nord.",
+      "en": "Lakes, quiet forests and horizons of the Far North."
+    },
+    "cities": []
+  },
+  {
+    "slug": "sweden",
+    "isoNumeric": "752",
+    "name": {
+      "it": "Svezia",
+      "fr": "Suède",
+      "en": "Sweden"
+    },
+    "intro": {
+      "it": "Foreste, isole e città dal ritmo tranquillo.",
+      "fr": "Forêts, îles et villes au rythme paisible.",
+      "en": "Forests, islands and cities with a gentle rhythm."
+    },
+    "cities": []
+  },
+  {
+    "slug": "usa",
+    "isoNumeric": "840",
+    "name": {
+      "it": "Stati Uniti",
+      "fr": "États-Unis",
+      "en": "United States"
+    },
+    "intro": {
+      "it": "Grandi città, paesaggi sconfinati e mille façons de voyager.",
+      "fr": "Grandes villes, paysages immenses et mille façons de voyager.",
+      "en": "Big cities, vast landscapes and a thousand ways to travel."
+    },
+    "cities": []
+  },
+  {
+    "slug": "latvia",
+    "isoNumeric": "428",
+    "name": {
+      "it": "Lettonia",
+      "fr": "Lettonie",
+      "en": "Latvia"
+    },
+    "intro": {
+      "it": "Spiagge baltiche, foreste di pini e città Art nouveau.",
+      "fr": "Plages baltes, forêts de pins et villes Art nouveau.",
+      "en": "Baltic beaches, pine forests and Art Nouveau streets."
+    },
+    "cities": []
+  },
+  {
+    "slug": "austria",
+    "isoNumeric": "040",
+    "name": {
+      "it": "Austria",
+      "fr": "Autriche",
+      "en": "Austria"
+    },
+    "intro": {
+      "it": "Alpi, laghi e città eleganti tra montagne e musique.",
+      "fr": "Alpes, lacs et villes élégantes entre montagnes et musique.",
+      "en": "Alps, lakes and elegant cities among mountains and music."
+    },
+    "cities": []
+  },
+  {
+    "slug": "denmark",
+    "isoNumeric": "208",
+    "name": {
+      "it": "Danimarca",
+      "fr": "Danemark",
+      "en": "Denmark"
+    },
+    "intro": {
+      "it": "Porti colorati, design nordico e cultura della bicicletta.",
+      "fr": "Ports colorés, design nordique et culture du vélo.",
+      "en": "Colourful harbours, Nordic design and a love of cycling."
+    },
+    "cities": []
+  },
+  {
+    "slug": "lithuania",
+    "isoNumeric": "440",
+    "name": {
+      "it": "Lituania",
+      "fr": "Lituanie",
+      "en": "Lithuania"
+    },
+    "intro": {
+      "it": "Vieilles villes, forêts et paysages paisibles de la Baltique.",
+      "fr": "Vieilles villes, forêts et paysages paisibles de la Baltique.",
+      "en": "Old towns, forests and peaceful Baltic landscapes."
+    },
+    "cities": []
+  },
+  {
+    "slug": "poland",
+    "isoNumeric": "616",
+    "name": {
+      "it": "Polonia",
+      "fr": "Pologne",
+      "en": "Poland"
+    },
+    "intro": {
+      "it": "Places historiques, villes créatives et grands espaces naturels.",
+      "fr": "Places historiques, villes créatives et grands espaces naturels.",
+      "en": "Historic squares, creative cities and wide open natural spaces."
+    },
+    "cities": []
+  },
+  {
+    "slug": "netherlands",
+    "isoNumeric": "528",
+    "name": {
+      "it": "Paesi Bassi",
+      "fr": "Pays-Bas",
+      "en": "Netherlands"
+    },
+    "intro": {
+      "it": "Canaux, maisons étroites et routes à vélo à travers les polders.",
+      "fr": "Canaux, maisons étroites et itinéraires à vélo à travers les polders.",
+      "en": "Canals, narrow houses and cycling routes across the lowlands."
+    },
+    "cities": []
+  },
+  {
+    "slug": "england",
+    "isoNumeric": "826",
+    "name": {
+      "it": "Inghilterra",
+      "fr": "Angleterre",
+      "en": "England"
+    },
+    "intro": {
+      "it": "Villages de pierre, villes culturelles et paysages verdoyants.",
+      "fr": "Villages de pierre, villes culturelles et paysages verdoyants.",
+      "en": "Stone villages, cultural cities and rolling green landscapes."
+    },
+    "cities": []
+  },
+  {
+    "slug": "slovenia",
+    "isoNumeric": "705",
+    "name": {
+      "it": "Slovenia",
+      "fr": "Slovénie",
+      "en": "Slovenia"
+    },
+    "intro": {
+      "it": "Lacs alpins, montagnes et petites villes pleines de charme.",
+      "fr": "Lacs alpins, montagnes et petites villes pleines de charme.",
+      "en": "Alpine lakes, mountains and charming little towns."
+    },
+    "cities": []
+  },
+  {
+    "slug": "india",
+    "isoNumeric": "356",
+    "name": {
+      "it": "India",
+      "fr": "Inde",
+      "en": "India"
+    },
+    "intro": {
+      "it": "Couleurs, saveurs et paysages d'une incroyable diversité.",
+      "fr": "Couleurs, saveurs et paysages d'une incroyable diversité.",
+      "en": "Colours, flavours and landscapes of extraordinary diversity."
+    },
+    "cities": []
   }
 ]
