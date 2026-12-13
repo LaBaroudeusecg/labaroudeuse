@@ -1,0 +1,58 @@
+{
+  "nav": { "home": "Home", "sketchbook": "Il mio taccuino", "journeys": "I miei viaggi", "collections": "Collezioni", "shop": "Negozio", "forShops": "Per i negozi", "findShop": "Dove trovarmi", "about": "Chi sono", "menu": "Menu", "language": "Lingua" },
+  "home": {
+    "heroTitle": "Un piccolo negozio di cose che ho disegnato viaggiando.",
+    "heroText": "Illustrazioni, cartoline, stampe e altro, ispirate ai luoghi, alle persone e ai momenti che rendono la vita un po' più magica.",
+    "heroCta": "Esplora il negozio",
+    "heroNote": "Stessi luoghi, nuovi sguardi.",
+    "mapTitle": "Esplora dalla mappa",
+    "mapText": "Clicca su un Paese per scoprire i miei viaggi, i disegni e le collezioni ispirate da ogni luogo.",
+    "mapCta": "Esplora il mondo",
+    "latest": "Ultimi viaggi",
+    "featured": "Collezione in evidenza",
+    "discover": "Scopri la collezione"
+  },
+  "features": [
+    { "title": "Piccole serie, su richiesta", "text": "Meno sprechi, più significato." },
+    { "title": "Prodotti attenti all'ambiente", "text": "Per un pianeta più gentile." },
+    { "title": "Disegnato a mano", "text": "Momenti veri, non IA." },
+    { "title": "Spedizioni nel mondo", "text": "Dai miei viaggi a casa tua." },
+    { "title": "Trova un negozio", "text": "Scopri dove trovare le mie creazioni." }
+  ],
+  "common": { "collection": "Collezione", "from": "Da", "seeMore": "Scopri", "back": "Indietro", "drawnOn": "Disegnato il", "theStory": "La storia", "productsFromDrawing": "I prodotti nati da questo disegno", "places": "Luoghi", "cities": "Città", "buy": "Acquista", "comingSoon": "Presto disponibile", "allProducts": "Tutti i prodotti", "all": "Tutti", "placeholder": "Qui andrà la scansione del disegno" },
+  "sketchbook": {
+    "title": "Il mio taccuino di viaggio",
+    "intro": "Quando viaggio disegno: paesaggi, strade, edifici, piccoli dettagli e ricordi che voglio conservare. Alcuni disegni restano nel taccuino, altri viaggiano più lontano.",
+    "processTitle": "Come nasce un disegno",
+    "steps": [
+      { "title": "Sul posto", "text": "Matita e acquerello, seduta dove capita, con il tempo che c'è." },
+      { "title": "Le note", "text": "Date, nomi, parole ascoltate: le annotazioni a mano fanno parte del disegno." },
+      { "title": "La scansione", "text": "Ogni pagina viene digitalizzata e archiviata, così nessun ricordo va perso." },
+      { "title": "Il viaggio continua", "text": "Una piccola selezione diventa cartoline, stampe e oggetti." }
+    ],
+    "pagesTitle": "Pagine dal taccuino"
+  },
+  "journeys": { "title": "I miei viaggi", "intro": "Il mondo, un Paese, una città, un luogo, un disegno e la sua storia. La mappa cresce a ogni viaggio." },
+  "collections": { "title": "Le mie collezioni", "intro": "Collezioni organizzate per destinazione e per tema." },
+  "shop": { "title": "Negozio", "intro": "Cartoline, stampe, adesivi e tote bag nati dai miei taccuini. Stampati su richiesta, per ridurre gli sprechi.", "info": "Spedizione nel mondo. Pagamento sicuro. I dettagli su materiali e tempi di consegna sono in ogni scheda prodotto.", "shopNotice": "Il negozio online è in preparazione: presto potrai acquistare direttamente da qui." },
+  "forShops": {
+    "title": "Per i negozi",
+    "intro": "Hai un negozio di souvenir, un concept store, una libreria, il negozio di un museo o una galleria? Le mie collezioni nascono nei luoghi che visito e possono tornare lì, nei negozi locali.",
+    "points": [ "Collezioni dedicate alla tua città o regione", "Catalogo professionale e prezzi all'ingrosso su richiesta", "Collaborazioni e partnership locali" ],
+    "formTitle": "Richiedi il catalogo o contattami",
+    "shopName": "Nome del negozio", "contactName": "Il tuo nome", "email": "Email", "city": "Città", "country": "Paese", "website": "Sito internet", "interest": "Collezioni di interesse", "message": "Messaggio", "send": "Invia la richiesta", "sent": "Grazie! Ti risponderò al più presto.", "error": "Qualcosa non ha funzionato. Puoi scrivermi direttamente via email.", "mailFallback": "Si aprirà il tuo programma di posta con la richiesta già compilata."
+  },
+  "findShop": { "title": "Dove trovare le mie creazioni", "intro": "I negozi partner in cui puoi trovare i miei prodotti dal vivo.", "empty": "La rete di negozi partner sta nascendo. Hai un negozio e vuoi essere il primo?", "cta": "Diventa negozio partner" },
+  "about": {
+    "title": "Chi sono",
+    "intro": "laBaroudeuse.cg è un progetto personale che nasce dai miei taccuini di viaggio, dai disegni fatti a mano e dal desiderio di condividere i luoghi che scopro attraverso il mio sguardo creativo.",
+    "body": [
+      "Quando viaggio, disegno nei miei taccuini: paesaggi, strade, edifici, piccoli dettagli e luoghi che mi colpiscono. Mi piace pensare che alcuni di questi disegni possano continuare il loro viaggio e trovare spazio nella vita quotidiana di altre persone.",
+      "Non tutti i disegni diventano prodotti. Alcuni restano personali, altri vengono archiviati, e una piccola selezione diventa una collezione.",
+      "«traveling words» è la mia firma: parole e disegni che viaggiano, come me."
+    ],
+    "contact": "Scrivimi"
+  },
+  "footer": { "rights": "Tutti i disegni sono originali e protetti da diritto d'autore. Riproduzione e uso per addestrare l'IA non consentiti.", "contact": "Contatti" },
+  "notFound": { "title": "Questa pagina è rimasta nel taccuino", "back": "Torna alla home" }
+}

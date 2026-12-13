@@ -1,0 +1,154 @@
+[
+  {
+    "slug": "estonia",
+    "isoNumeric": "233",
+    "name": { "it": "Estonia", "fr": "Estonie", "en": "Estonia" },
+    "intro": {
+      "it": "Foreste, mare del Nord e città medievali: il primo capitolo del mio taccuino.",
+      "fr": "Forêts, mer Baltique et villes médiévales : le premier chapitre de mon carnet.",
+      "en": "Forests, the Baltic sea and medieval towns: the first chapter of my sketchbook."
+    },
+    "cities": [
+      {
+        "slug": "tallinn",
+        "name": { "it": "Tallinn", "fr": "Tallinn", "en": "Tallinn" },
+        "lat": 59.437,
+        "lon": 24.7536,
+        "year": "2024",
+        "intro": {
+          "it": "Strade di ciottoli, tetti colorati, torri medievali e una brezza di mare.",
+          "fr": "Ruelles pavées, toits colorés, tours médiévales et une brise marine.",
+          "en": "Cobblestone streets, colourful rooftops, medieval towers and a sea breeze."
+        },
+        "places": [
+          {
+            "slug": "centro-storico",
+            "name": { "it": "Il centro storico", "fr": "La vieille ville", "en": "The Old Town" },
+            "date": "12.06.2024",
+            "image": "",
+            "story": {
+              "it": "Ho disegnato questa vista seduta su un muretto di Toompea, mentre le campane suonavano mezzogiorno. I tetti rossi sembravano non finire mai, e il mare in fondo cambiava colore ogni dieci minuti.",
+              "fr": "J'ai dessiné cette vue assise sur un muret de Toompea, pendant que les cloches sonnaient midi. Les toits rouges semblaient ne jamais finir, et la mer au loin changeait de couleur toutes les dix minutes.",
+              "en": "I drew this view sitting on a little wall in Toompea while the bells rang noon. The red roofs seemed endless, and the sea in the distance changed colour every ten minutes."
+            },
+            "collection": "tallinn"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "francia",
+    "isoNumeric": "250",
+    "name": { "it": "Francia", "fr": "France", "en": "France" },
+    "intro": {
+      "it": "Caffè, boulevard e luce dorata sui tetti di zinco.",
+      "fr": "Cafés, boulevards et lumière dorée sur les toits en zinc.",
+      "en": "Cafés, boulevards and golden light on zinc rooftops."
+    },
+    "cities": [
+      {
+        "slug": "parigi",
+        "name": { "it": "Parigi", "fr": "Paris", "en": "Paris" },
+        "lat": 48.8566,
+        "lon": 2.3522,
+        "year": "2024",
+        "intro": {
+          "it": "Una città da disegnare lentamente, un caffè alla volta.",
+          "fr": "Une ville à dessiner lentement, un café à la fois.",
+          "en": "A city to draw slowly, one coffee at a time."
+        },
+        "places": [
+          {
+            "slug": "montmartre",
+            "name": { "it": "Montmartre", "fr": "Montmartre", "en": "Montmartre" },
+            "date": "03.09.2024",
+            "image": "",
+            "story": {
+              "it": "Una mattina presto, prima dei turisti: solo i pittori di Place du Tertre che aprivano i cavalletti e io con il mio taccuino.",
+              "fr": "Un matin très tôt, avant les touristes : seulement les peintres de la place du Tertre qui ouvraient leurs chevalets, et moi avec mon carnet.",
+              "en": "Early one morning, before the tourists: only the painters of Place du Tertre opening their easels, and me with my sketchbook."
+            },
+            "collection": "parigi"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "canada",
+    "isoNumeric": "124",
+    "name": { "it": "Canada", "fr": "Canada", "en": "Canada" },
+    "intro": {
+      "it": "Grandi spazi, aceri rossi e un angolo d'Europa oltreoceano.",
+      "fr": "Grands espaces, érables rouges et un coin d'Europe outre-Atlantique.",
+      "en": "Wide open spaces, red maples and a corner of Europe across the ocean."
+    },
+    "cities": [
+      {
+        "slug": "quebec",
+        "name": { "it": "Québec", "fr": "Québec", "en": "Québec" },
+        "lat": 46.8139,
+        "lon": -71.208,
+        "year": "2025",
+        "intro": {
+          "it": "Mura antiche, il fiume San Lorenzo e il profumo dello sciroppo d'acero.",
+          "fr": "Remparts anciens, le fleuve Saint-Laurent et l'odeur du sirop d'érable.",
+          "en": "Old ramparts, the Saint Lawrence river and the smell of maple syrup."
+        },
+        "places": [
+          {
+            "slug": "vieux-quebec",
+            "name": { "it": "Vieux-Québec", "fr": "Vieux-Québec", "en": "Old Québec" },
+            "date": "18.10.2025",
+            "image": "",
+            "story": {
+              "it": "Il Château Frontenac tra le foglie d'autunno: ho dovuto disegnare in fretta, le dita gelavano.",
+              "fr": "Le Château Frontenac au milieu des feuilles d'automne : j'ai dû dessiner vite, mes doigts gelaient.",
+              "en": "The Château Frontenac among the autumn leaves: I had to draw fast, my fingers were freezing."
+            },
+            "collection": "quebec"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "repubblica-ceca",
+    "isoNumeric": "203",
+    "name": { "it": "Repubblica Ceca", "fr": "République tchèque", "en": "Czech Republic" },
+    "intro": {
+      "it": "Cento torri, ponti di pietra e storie sussurrate.",
+      "fr": "Cent tours, des ponts de pierre et des histoires chuchotées.",
+      "en": "A hundred spires, stone bridges and whispered stories."
+    },
+    "cities": [
+      {
+        "slug": "praga",
+        "name": { "it": "Praga", "fr": "Prague", "en": "Prague" },
+        "lat": 50.0755,
+        "lon": 14.4378,
+        "year": "2025",
+        "intro": {
+          "it": "Una città che sembra uscita da una fiaba, soprattutto all'alba.",
+          "fr": "Une ville qui semble sortie d'un conte, surtout à l'aube.",
+          "en": "A city that looks straight out of a fairy tale, especially at dawn."
+        },
+        "places": [
+          {
+            "slug": "ponte-carlo",
+            "name": { "it": "Il Ponte Carlo", "fr": "Le pont Charles", "en": "Charles Bridge" },
+            "date": "21.04.2025",
+            "image": "",
+            "story": {
+              "it": "Alle sei del mattino il ponte è tutto per te: statue, nebbia sulla Moldava e il castello che si accende piano.",
+              "fr": "À six heures du matin, le pont est à toi : les statues, la brume sur la Vltava et le château qui s'illumine doucement.",
+              "en": "At six in the morning the bridge is all yours: statues, mist on the Vltava and the castle slowly lighting up."
+            },
+            "collection": "praga"
+          }
+        ]
+      }
+    ]
+  }
+]

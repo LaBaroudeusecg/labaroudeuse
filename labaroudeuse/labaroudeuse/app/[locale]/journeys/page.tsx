@@ -1,0 +1,36 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import WorldMap from "@/components/WorldMap";
+import Sketch from "@/components/Sketch";
+import { countries } from "@/lib/content";
+import { readParams } from "@/lib/params";
+import { tr, isLocale } from "@/lib/i18n";
+import { getDictionary } from "@/lib/dictionary";
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  return isLocale(locale) ? { title: getDictionary(locale).journeys.title } : {};
+}
+
+export default async function Journeys({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale, t } = await readParams(params);
+  return (
+    <div className="page">
+      <header className="page-head">
+        <h1>{t.journeys.title}</h1>
+        <p className="lead">{t.journeys.intro}</p>
+      </header>
+      <div className="paper map-full"><WorldMap locale={locale} /></div>
+      <div className="grid-cards">
+        {countries.map((c) => (
+          <Link key={c.slug} href={`/${locale}/journeys/${c.slug}`} className="collection-card">
+            <div className="polaroid"><Sketch seed={c.slug} label={tr(c.name, locale)} image={c.cities[0]?.places[0]?.image} /></div>
+            <h3>{tr(c.name, locale)}</h3>
+            <p>{tr(c.intro, locale)}</p>
+            <span className="small muted">{c.cities.map((city) => tr(city.name, locale)).join(" · ")}</span>
+          </Link>
+        ))}
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,3 @@
+Metti qui le scansioni dei disegni e le foto dei prodotti (jpg, png o webp).
+Poi scrivi il percorso nel file content/... corrispondente, per esempio:
+  "image": "/drawings/tallinn-centro-storico.jpg"

@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "tallinn",
+    "number": "01",
+    "country": "estonia",
+    "city": "tallinn",
+    "theme": { "it": "Città medievali", "fr": "Villes médiévales", "en": "Medieval towns" },
+    "name": { "it": "Tallinn", "fr": "Tallinn", "en": "Tallinn" },
+    "description": {
+      "it": "Strade di ciottoli, tetti colorati, torri medievali e brezza di mare: questa collezione racconta il fascino e la magia tranquilla di Tallinn, in Estonia.",
+      "fr": "Ruelles pavées, toits colorés, tours médiévales et brise marine : cette collection capture le charme et la magie tranquille de Tallinn, en Estonie.",
+      "en": "Cobblestone streets, colourful rooftops, medieval towers and a sea breeze: this collection captures the charm and quiet magic of Tallinn, Estonia."
+    },
+    "featured": true
+  },
+  {
+    "slug": "parigi",
+    "number": "02",
+    "country": "francia",
+    "city": "parigi",
+    "theme": { "it": "Caffè e boulevard", "fr": "Cafés et boulevards", "en": "Cafés and boulevards" },
+    "name": { "it": "Parigi", "fr": "Paris", "en": "Paris" },
+    "description": {
+      "it": "Le scalinate di Montmartre, i tavolini dei caffè e la luce dorata del mattino.",
+      "fr": "Les escaliers de Montmartre, les terrasses de café et la lumière dorée du matin.",
+      "en": "The steps of Montmartre, café terraces and golden morning light."
+    },
+    "featured": false
+  },
+  {
+    "slug": "quebec",
+    "number": "03",
+    "country": "canada",
+    "city": "quebec",
+    "theme": { "it": "Autunno", "fr": "Automne", "en": "Autumn" },
+    "name": { "it": "Québec", "fr": "Québec", "en": "Québec" },
+    "description": {
+      "it": "Mura antiche, foglie d'acero e il grande fiume: un autunno da portare a casa.",
+      "fr": "Remparts anciens, feuilles d'érable et le grand fleuve : un automne à emporter chez soi.",
+      "en": "Old ramparts, maple leaves and the great river: an autumn to take home."
+    },
+    "featured": false
+  },
+  {
+    "slug": "praga",
+    "number": "04",
+    "country": "repubblica-ceca",
+    "city": "praga",
+    "theme": { "it": "Città medievali", "fr": "Villes médiévales", "en": "Medieval towns" },
+    "name": { "it": "Praga", "fr": "Prague", "en": "Prague" },
+    "description": {
+      "it": "Ponti di pietra, statue e torri all'alba sulla Moldava.",
+      "fr": "Ponts de pierre, statues et tours à l'aube sur la Vltava.",
+      "en": "Stone bridges, statues and spires at dawn over the Vltava."
+    },
+    "featured": false
+  }
+]

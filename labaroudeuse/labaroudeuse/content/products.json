@@ -1,0 +1,306 @@
+[
+  {
+    "slug": "tallinn-print",
+    "collection": "tallinn",
+    "type": "print",
+    "name": {
+      "it": "Stampa Tallinn",
+      "fr": "Affiche Tallinn",
+      "en": "Print Tallinn"
+    },
+    "description": {
+      "it": "Stampa giclée su carta d'archivio 250 g, formati A5, A4 e A3.",
+      "fr": "Impression giclée sur papier d'archive 250 g, formats A5, A4 et A3.",
+      "en": "Giclée print on 250 g archival paper, A5, A4 and A3 sizes."
+    },
+    "price": 18.0,
+    "priceFrom": true,
+    "image": "",
+    "buyUrl": ""
+  },
+  {
+    "slug": "tallinn-postcards",
+    "collection": "tallinn",
+    "type": "postcards",
+    "name": {
+      "it": "Set di cartoline Tallinn",
+      "fr": "Set de cartes postales Tallinn",
+      "en": "Postcards set Tallinn"
+    },
+    "description": {
+      "it": "Set di 6 cartoline 10×15 cm su carta riciclata.",
+      "fr": "Set de 6 cartes postales 10×15 cm sur papier recyclé.",
+      "en": "Set of 6 postcards, 10×15 cm, on recycled paper."
+    },
+    "price": 12.0,
+    "priceFrom": false,
+    "image": "",
+    "buyUrl": ""
+  },
+  {
+    "slug": "tallinn-tote",
+    "collection": "tallinn",
+    "type": "tote",
+    "name": {
+      "it": "Tote bag Tallinn",
+      "fr": "Tote bag Tallinn",
+      "en": "Tote bag Tallinn"
+    },
+    "description": {
+      "it": "Borsa in cotone biologico, stampa a un colore.",
+      "fr": "Sac en coton biologique, impression une couleur.",
+      "en": "Organic cotton bag, one-colour print."
+    },
+    "price": 28.0,
+    "priceFrom": false,
+    "image": "",
+    "buyUrl": ""
+  },
+  {
+    "slug": "tallinn-sticker",
+    "collection": "tallinn",
+    "type": "sticker",
+    "name": {
+      "it": "Adesivo Tallinn",
+      "fr": "Sticker Tallinn",
+      "en": "Sticker Tallinn"
+    },
+    "description": {
+      "it": "Adesivo in vinile opaco, resistente all'acqua, circa 8 cm.",
+      "fr": "Sticker en vinyle mat, résistant à l'eau, environ 8 cm.",
+      "en": "Matte vinyl sticker, water resistant, about 8 cm."
+    },
+    "price": 4.5,
+    "priceFrom": false,
+    "image": "",
+    "buyUrl": ""
+  },
+  {
+    "slug": "parigi-print",
+    "collection": "parigi",
+    "type": "print",
+    "name": {
+      "it": "Stampa Parigi",
+      "fr": "Affiche Paris",
+      "en": "Print Paris"
+    },
+    "description": {
+      "it": "Stampa giclée su carta d'archivio 250 g, formati A5, A4 e A3.",
+      "fr": "Impression giclée sur papier d'archive 250 g, formats A5, A4 et A3.",
+      "en": "Giclée print on 250 g archival paper, A5, A4 and A3 sizes."
+    },
+    "price": 18.0,
+    "priceFrom": true,
+    "image": "",
+    "buyUrl": ""
+  },
+  {
+    "slug": "parigi-postcards",
+    "collection": "parigi",
+    "type": "postcards",
+    "name": {
+      "it": "Set di cartoline Parigi",
+      "fr": "Set de cartes postales Paris",
+      "en": "Postcards set Paris"
+    },
+    "description": {
+      "it": "Set di 6 cartoline 10×15 cm su carta riciclata.",
+      "fr": "Set de 6 cartes postales 10×15 cm sur papier recyclé.",
+      "en": "Set of 6 postcards, 10×15 cm, on recycled paper."
+    },
+    "price": 12.0,
+    "priceFrom": false,
+    "image": "",
+    "buyUrl": ""
+  },
+  {
+    "slug": "parigi-tote",
+    "collection": "parigi",
+    "type": "tote",
+    "name": {
+      "it": "Tote bag Parigi",
+      "fr": "Tote bag Paris",
+      "en": "Tote bag Paris"
+    },
+    "description": {
+      "it": "Borsa in cotone biologico, stampa a un colore.",
+      "fr": "Sac en coton biologique, impression une couleur.",
+      "en": "Organic cotton bag, one-colour print."
+    },
+    "price": 28.0,
+    "priceFrom": false,
+    "image": "",
+    "buyUrl": ""
+  },
+  {
+    "slug": "parigi-sticker",
+    "collection": "parigi",
+    "type": "sticker",
+    "name": {
+      "it": "Adesivo Parigi",
+      "fr": "Sticker Paris",
+      "en": "Sticker Paris"
+    },
+    "description": {
+      "it": "Adesivo in vinile opaco, resistente all'acqua, circa 8 cm.",
+      "fr": "Sticker en vinyle mat, résistant à l'eau, environ 8 cm.",
+      "en": "Matte vinyl sticker, water resistant, about 8 cm."
+    },
+    "price": 4.5,
+    "priceFrom": false,
+    "image": "",
+    "buyUrl": ""
+  },
+  {
+    "slug": "quebec-print",
+    "collection": "quebec",
+    "type": "print",
+    "name": {
+      "it": "Stampa Québec",
+      "fr": "Affiche Québec",
+      "en": "Print Québec"
+    },
+    "description": {
+      "it": "Stampa giclée su carta d'archivio 250 g, formati A5, A4 e A3.",
+      "fr": "Impression giclée sur papier d'archive 250 g, formats A5, A4 et A3.",
+      "en": "Giclée print on 250 g archival paper, A5, A4 and A3 sizes."
+    },
+    "price": 18.0,
+    "priceFrom": true,
+    "image": "",
+    "buyUrl": ""
+  },
+  {
+    "slug": "quebec-postcards",
+    "collection": "quebec",
+    "type": "postcards",
+    "name": {
+      "it": "Set di cartoline Québec",
+      "fr": "Set de cartes postales Québec",
+      "en": "Postcards set Québec"
+    },
+    "description": {
+      "it": "Set di 6 cartoline 10×15 cm su carta riciclata.",
+      "fr": "Set de 6 cartes postales 10×15 cm sur papier recyclé.",
+      "en": "Set of 6 postcards, 10×15 cm, on recycled paper."
+    },
+    "price": 12.0,
+    "priceFrom": false,
+    "image": "",
+    "buyUrl": ""
+  },
+  {
+    "slug": "quebec-tote",
+    "collection": "quebec",
+    "type": "tote",
+    "name": {
+      "it": "Tote bag Québec",
+      "fr": "Tote bag Québec",
+      "en": "Tote bag Québec"
+    },
+    "description": {
+      "it": "Borsa in cotone biologico, stampa a un colore.",
+      "fr": "Sac en coton biologique, impression une couleur.",
+      "en": "Organic cotton bag, one-colour print."
+    },
+    "price": 28.0,
+    "priceFrom": false,
+    "image": "",
+    "buyUrl": ""
+  },
+  {
+    "slug": "quebec-sticker",
+    "collection": "quebec",
+    "type": "sticker",
+    "name": {
+      "it": "Adesivo Québec",
+      "fr": "Sticker Québec",
+      "en": "Sticker Québec"
+    },
+    "description": {
+      "it": "Adesivo in vinile opaco, resistente all'acqua, circa 8 cm.",
+      "fr": "Sticker en vinyle mat, résistant à l'eau, environ 8 cm.",
+      "en": "Matte vinyl sticker, water resistant, about 8 cm."
+    },
+    "price": 4.5,
+    "priceFrom": false,
+    "image": "",
+    "buyUrl": ""
+  },
+  {
+    "slug": "praga-print",
+    "collection": "praga",
+    "type": "print",
+    "name": {
+      "it": "Stampa Praga",
+      "fr": "Affiche Prague",
+      "en": "Print Prague"
+    },
+    "description": {
+      "it": "Stampa giclée su carta d'archivio 250 g, formati A5, A4 e A3.",
+      "fr": "Impression giclée sur papier d'archive 250 g, formats A5, A4 et A3.",
+      "en": "Giclée print on 250 g archival paper, A5, A4 and A3 sizes."
+    },
+    "price": 18.0,
+    "priceFrom": true,
+    "image": "",
+    "buyUrl": ""
+  },
+  {
+    "slug": "praga-postcards",
+    "collection": "praga",
+    "type": "postcards",
+    "name": {
+      "it": "Set di cartoline Praga",
+      "fr": "Set de cartes postales Prague",
+      "en": "Postcards set Prague"
+    },
+    "description": {
+      "it": "Set di 6 cartoline 10×15 cm su carta riciclata.",
+      "fr": "Set de 6 cartes postales 10×15 cm sur papier recyclé.",
+      "en": "Set of 6 postcards, 10×15 cm, on recycled paper."
+    },
+    "price": 12.0,
+    "priceFrom": false,
+    "image": "",
+    "buyUrl": ""
+  },
+  {
+    "slug": "praga-tote",
+    "collection": "praga",
+    "type": "tote",
+    "name": {
+      "it": "Tote bag Praga",
+      "fr": "Tote bag Prague",
+      "en": "Tote bag Prague"
+    },
+    "description": {
+      "it": "Borsa in cotone biologico, stampa a un colore.",
+      "fr": "Sac en coton biologique, impression une couleur.",
+      "en": "Organic cotton bag, one-colour print."
+    },
+    "price": 28.0,
+    "priceFrom": false,
+    "image": "",
+    "buyUrl": ""
+  },
+  {
+    "slug": "praga-sticker",
+    "collection": "praga",
+    "type": "sticker",
+    "name": {
+      "it": "Adesivo Praga",
+      "fr": "Sticker Prague",
+      "en": "Sticker Prague"
+    },
+    "description": {
+      "it": "Adesivo in vinile opaco, resistente all'acqua, circa 8 cm.",
+      "fr": "Sticker en vinyle mat, résistant à l'eau, environ 8 cm.",
+      "en": "Matte vinyl sticker, water resistant, about 8 cm."
+    },
+    "price": 4.5,
+    "priceFrom": false,
+    "image": "",
+    "buyUrl": ""
+  }
+]
