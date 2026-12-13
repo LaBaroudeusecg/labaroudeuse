@@ -2,7 +2,7 @@
   "nav": {
     "home": "Home",
     "sketchbook": "My travel journal",
-    "journeys": "My journeys",
+    "journeys": "My Wanderings",
     "collections": "Collections",
     "shop": "Shop",
     "forShops": "For shops",
@@ -90,7 +90,7 @@
     "pagesTitle": "Pages from the sketchbook"
   },
   "journeys": {
-    "title": "My journeys",
+    "title": "My Wanderings",
     "intro": "The world, a country, a city, a place, a drawing and its story. The map grows with every trip."
   },
   "collections": {
