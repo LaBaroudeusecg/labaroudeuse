@@ -17,10 +17,11 @@ export default function Footer({ locale, t }: { locale: Locale; t: Dictionary })
           <p className="brand-name">{site.brand}</p>
           <p className="brand-sig">{site.signature}</p>
         </div>
-        <nav>
+        <nav aria-label="Footer navigation">
           {navItems(locale, t).map((i) => (
             <Link key={i.href} href={i.href}>{i.label}</Link>
           ))}
+          <Link href={`/${locale}/for-shops`}>{t.nav.forShops}</Link>
           <Link href={`/${locale}/find-a-shop`}>{t.nav.findShop}</Link>
         </nav>
         <div>
