@@ -1,48 +1,136 @@
 {
-  "nav": { "home": "Accueil", "sketchbook": "Mon carnet", "journeys": "Mes voyages", "collections": "Collections", "shop": "Boutique", "forShops": "Pour les boutiques", "findShop": "Où me trouver", "about": "À propos", "menu": "Menu", "language": "Langue" },
+  "nav": {
+    "home": "Accueil",
+    "sketchbook": "Mon carnet",
+    "journeys": "Mes voyages",
+    "collections": "Collections",
+    "shop": "Boutique",
+    "forShops": "Pour les boutiques",
+    "findShop": "Où me trouver",
+    "about": "À propos",
+    "menu": "Menu",
+    "language": "Langue"
+  },
   "home": {
     "heroTitle": "Une petite boutique de choses dessinées en voyage.",
     "heroText": "Illustrations, cartes postales, affiches et plus encore, inspirées des lieux, des gens et des moments qui rendent la vie un peu plus magique.",
-    "heroCta": "Découvrir la boutique",
+    "heroCta": "Découvrir mon carnet",
     "heroNote": "Mêmes lieux, nouveaux regards.",
     "mapTitle": "Explorer par la carte",
     "mapText": "Clique sur un pays pour découvrir mes voyages, mes dessins et les collections inspirées par chaque lieu.",
     "mapCta": "Explorer le monde",
     "latest": "Derniers voyages",
     "featured": "Collection à la une",
-    "discover": "Découvrir la collection"
+    "discover": "Découvrir la collection",
+    "storyEyebrow": "Un peu de moi",
+    "storyTitle": "Chaque voyage laisse une histoire à dessiner.",
+    "storyText": "Je suis la voyageuse et illustratrice derrière laBaroudeuse.cg. Je recueille dans mes carnets les lieux, les petits détails et les instants qui me marquent, puis je partage certains de ces souvenirs à travers des créations dessinées à la main.",
+    "storyCta": "Entrer dans mon carnet"
   },
   "features": [
-    { "title": "Petites séries, à la demande", "text": "Moins de gaspillage, plus de sens." },
-    { "title": "Produits responsables", "text": "Pour une planète plus douce." },
-    { "title": "Dessiné à la main", "text": "De vrais moments, pas d'IA." },
-    { "title": "Livraison dans le monde", "text": "De mes voyages jusqu'à chez toi." },
-    { "title": "Trouver une boutique", "text": "Découvre où trouver mes créations." }
+    {
+      "title": "Petites séries, à la demande",
+      "text": "Moins de gaspillage, plus de sens."
+    },
+    {
+      "title": "Produits responsables",
+      "text": "Pour une planète plus douce."
+    },
+    {
+      "title": "Dessiné à la main",
+      "text": "De vrais moments, pas d'IA."
+    },
+    {
+      "title": "Livraison dans le monde",
+      "text": "De mes voyages jusqu'à chez toi."
+    },
+    {
+      "title": "Trouver une boutique",
+      "text": "Découvre où trouver mes créations."
+    }
   ],
-  "common": { "collection": "Collection", "from": "Dès", "seeMore": "Découvrir", "back": "Retour", "drawnOn": "Dessiné le", "theStory": "L'histoire", "productsFromDrawing": "Les produits nés de ce dessin", "places": "Lieux", "cities": "Villes", "buy": "Acheter", "comingSoon": "Bientôt disponible", "allProducts": "Tous les produits", "all": "Tous", "placeholder": "Ici, le scan du dessin" },
+  "common": {
+    "collection": "Collection",
+    "from": "Dès",
+    "seeMore": "Découvrir",
+    "back": "Retour",
+    "drawnOn": "Dessiné le",
+    "theStory": "L'histoire",
+    "productsFromDrawing": "Les produits nés de ce dessin",
+    "places": "Lieux",
+    "cities": "Villes",
+    "buy": "Acheter",
+    "comingSoon": "Bientôt disponible",
+    "allProducts": "Tous les produits",
+    "all": "Tous",
+    "placeholder": "Ici, le scan du dessin"
+  },
   "sketchbook": {
     "title": "Mon carnet de voyage",
     "intro": "Quand je voyage, je dessine : paysages, rues, bâtiments, petits détails et souvenirs que je veux garder. Certains dessins restent dans le carnet, d'autres voyagent plus loin.",
     "processTitle": "Comment naît un dessin",
     "steps": [
-      { "title": "Sur place", "text": "Crayon et aquarelle, assise là où je peux, avec le temps qu'il fait." },
-      { "title": "Les notes", "text": "Dates, noms, mots entendus : les annotations font partie du dessin." },
-      { "title": "Le scan", "text": "Chaque page est numérisée et archivée, pour ne perdre aucun souvenir." },
-      { "title": "Le voyage continue", "text": "Une petite sélection devient cartes, affiches et objets." }
+      {
+        "title": "Sur place",
+        "text": "Crayon et aquarelle, assise là où je peux, avec le temps qu'il fait."
+      },
+      {
+        "title": "Les notes",
+        "text": "Dates, noms, mots entendus : les annotations font partie du dessin."
+      },
+      {
+        "title": "Le scan",
+        "text": "Chaque page est numérisée et archivée, pour ne perdre aucun souvenir."
+      },
+      {
+        "title": "Le voyage continue",
+        "text": "Une petite sélection devient cartes, affiches et objets."
+      }
     ],
     "pagesTitle": "Pages du carnet"
   },
-  "journeys": { "title": "Mes voyages", "intro": "Le monde, un pays, une ville, un lieu, un dessin et son histoire. La carte grandit à chaque voyage." },
-  "collections": { "title": "Mes collections", "intro": "Des collections organisées par destination et par thème." },
-  "shop": { "title": "Boutique", "intro": "Cartes postales, affiches, stickers et tote bags nés de mes carnets. Imprimés à la demande, pour limiter le gaspillage.", "info": "Livraison dans le monde. Paiement sécurisé. Les détails sur les matériaux et les délais sont dans chaque fiche produit.", "shopNotice": "La boutique en ligne est en préparation : bientôt, tu pourras acheter directement ici." },
+  "journeys": {
+    "title": "Mes voyages",
+    "intro": "Le monde, un pays, une ville, un lieu, un dessin et son histoire. La carte grandit à chaque voyage."
+  },
+  "collections": {
+    "title": "Mes collections",
+    "intro": "Des collections organisées par destination et par thème."
+  },
+  "shop": {
+    "title": "Boutique",
+    "intro": "Cartes postales, affiches, stickers et tote bags nés de mes carnets. Imprimés à la demande, pour limiter le gaspillage.",
+    "info": "Livraison dans le monde. Paiement sécurisé. Les détails sur les matériaux et les délais sont dans chaque fiche produit.",
+    "shopNotice": "La boutique en ligne est en préparation : bientôt, tu pourras acheter directement ici."
+  },
   "forShops": {
     "title": "Pour les boutiques",
     "intro": "Tu as une boutique de souvenirs, un concept store, une librairie, une boutique de musée ou une galerie ? Mes collections naissent dans les lieux que je visite et peuvent y revenir, dans les commerces locaux.",
-    "points": [ "Des collections dédiées à ta ville ou ta région", "Catalogue professionnel et tarifs de gros sur demande", "Collaborations et partenariats locaux" ],
+    "points": [
+      "Des collections dédiées à ta ville ou ta région",
+      "Catalogue professionnel et tarifs de gros sur demande",
+      "Collaborations et partenariats locaux"
+    ],
     "formTitle": "Demander le catalogue ou me contacter",
-    "shopName": "Nom de la boutique", "contactName": "Ton nom", "email": "E-mail", "city": "Ville", "country": "Pays", "website": "Site internet", "interest": "Collections qui t'intéressent", "message": "Message", "send": "Envoyer la demande", "sent": "Merci ! Je te réponds au plus vite.", "error": "Quelque chose n'a pas fonctionné. Tu peux m'écrire directement par e-mail.", "mailFallback": "Ton logiciel de messagerie va s'ouvrir avec la demande déjà remplie."
+    "shopName": "Nom de la boutique",
+    "contactName": "Ton nom",
+    "email": "E-mail",
+    "city": "Ville",
+    "country": "Pays",
+    "website": "Site internet",
+    "interest": "Collections qui t'intéressent",
+    "message": "Message",
+    "send": "Envoyer la demande",
+    "sent": "Merci ! Je te réponds au plus vite.",
+    "error": "Quelque chose n'a pas fonctionné. Tu peux m'écrire directement par e-mail.",
+    "mailFallback": "Ton logiciel de messagerie va s'ouvrir avec la demande déjà remplie."
   },
-  "findShop": { "title": "Où trouver mes créations", "intro": "Les boutiques partenaires où trouver mes produits en vrai.", "empty": "Le réseau de boutiques partenaires est en train de naître. Tu as une boutique et tu veux être la première ?", "cta": "Devenir boutique partenaire" },
+  "findShop": {
+    "title": "Où trouver mes créations",
+    "intro": "Les boutiques partenaires où trouver mes produits en vrai.",
+    "empty": "Le réseau de boutiques partenaires est en train de naître. Tu as une boutique et tu veux être la première ?",
+    "cta": "Devenir boutique partenaire"
+  },
   "about": {
     "title": "À propos",
     "intro": "laBaroudeuse.cg est un projet personnel né de mes carnets de voyage, de mes dessins faits main et de l'envie de partager les lieux que je découvre à travers mon regard d'illustratrice.",
@@ -53,6 +141,12 @@
     ],
     "contact": "M'écrire"
   },
-  "footer": { "rights": "Tous les dessins sont originaux et protégés par le droit d'auteur. Reproduction et utilisation pour entraîner l'IA interdites.", "contact": "Contact" },
-  "notFound": { "title": "Cette page est restée dans le carnet", "back": "Retour à l'accueil" }
+  "footer": {
+    "rights": "Tous les dessins sont originaux et protégés par le droit d'auteur. Reproduction et utilisation pour entraîner l'IA interdites.",
+    "contact": "Contact"
+  },
+  "notFound": {
+    "title": "Cette page est restée dans le carnet",
+    "back": "Retour à l'accueil"
+  }
 }
