@@ -1,48 +1,136 @@
 {
-  "nav": { "home": "Home", "sketchbook": "My sketchbook", "journeys": "My journeys", "collections": "Collections", "shop": "Shop", "forShops": "For shops", "findShop": "Find a local shop", "about": "About", "menu": "Menu", "language": "Language" },
+  "nav": {
+    "home": "Home",
+    "sketchbook": "My sketchbook",
+    "journeys": "My journeys",
+    "collections": "Collections",
+    "shop": "Shop",
+    "forShops": "For shops",
+    "findShop": "Find a local shop",
+    "about": "About",
+    "menu": "Menu",
+    "language": "Language"
+  },
   "home": {
     "heroTitle": "A little shop of things I drew while travelling.",
     "heroText": "Illustrations, postcards, prints and more, inspired by the places, people and moments that make life feel a little more magical.",
-    "heroCta": "Explore the shop",
+    "heroCta": "Discover my sketchbook",
     "heroNote": "Same places, new perspectives.",
     "mapTitle": "Explore by map",
     "mapText": "Click on a country to discover my journeys, the sketches and the collections inspired by each place.",
     "mapCta": "Explore the world",
     "latest": "Latest journeys",
     "featured": "Featured collection",
-    "discover": "Discover the collection"
+    "discover": "Discover the collection",
+    "storyEyebrow": "A little about me",
+    "storyTitle": "Every journey leaves a story to draw.",
+    "storyText": "I'm the traveller and illustrator behind laBaroudeuse.cg. I collect places, small details and moments in my sketchbooks, then share a few of those memories through hand-drawn creations.",
+    "storyCta": "Step into my sketchbook"
   },
   "features": [
-    { "title": "Small batches & on demand", "text": "Less waste, more meaning." },
-    { "title": "Eco-friendly products", "text": "For a kinder planet." },
-    { "title": "Hand-drawn illustrations", "text": "Real moments, not AI." },
-    { "title": "Worldwide shipping", "text": "From my travels to your home." },
-    { "title": "Find a local shop", "text": "Discover where to find my products." }
+    {
+      "title": "Small batches & on demand",
+      "text": "Less waste, more meaning."
+    },
+    {
+      "title": "Eco-friendly products",
+      "text": "For a kinder planet."
+    },
+    {
+      "title": "Hand-drawn illustrations",
+      "text": "Real moments, not AI."
+    },
+    {
+      "title": "Worldwide shipping",
+      "text": "From my travels to your home."
+    },
+    {
+      "title": "Find a local shop",
+      "text": "Discover where to find my products."
+    }
   ],
-  "common": { "collection": "Collection", "from": "From", "seeMore": "Discover", "back": "Back", "drawnOn": "Drawn on", "theStory": "The story", "productsFromDrawing": "Products made from this drawing", "places": "Places", "cities": "Cities", "buy": "Buy", "comingSoon": "Coming soon", "allProducts": "All products", "all": "All", "placeholder": "The drawing scan goes here" },
+  "common": {
+    "collection": "Collection",
+    "from": "From",
+    "seeMore": "Discover",
+    "back": "Back",
+    "drawnOn": "Drawn on",
+    "theStory": "The story",
+    "productsFromDrawing": "Products made from this drawing",
+    "places": "Places",
+    "cities": "Cities",
+    "buy": "Buy",
+    "comingSoon": "Coming soon",
+    "allProducts": "All products",
+    "all": "All",
+    "placeholder": "The drawing scan goes here"
+  },
   "sketchbook": {
     "title": "My travel sketchbook",
     "intro": "When I travel, I draw: landscapes, streets, buildings, small details and memories I want to keep. Some drawings stay in the sketchbook, others travel further.",
     "processTitle": "How a drawing is born",
     "steps": [
-      { "title": "On the spot", "text": "Pencil and watercolour, sitting wherever I can, in whatever weather." },
-      { "title": "The notes", "text": "Dates, names, overheard words: handwritten notes are part of the drawing." },
-      { "title": "The scan", "text": "Every page is digitised and archived, so no memory gets lost." },
-      { "title": "The journey goes on", "text": "A small selection becomes postcards, prints and objects." }
+      {
+        "title": "On the spot",
+        "text": "Pencil and watercolour, sitting wherever I can, in whatever weather."
+      },
+      {
+        "title": "The notes",
+        "text": "Dates, names, overheard words: handwritten notes are part of the drawing."
+      },
+      {
+        "title": "The scan",
+        "text": "Every page is digitised and archived, so no memory gets lost."
+      },
+      {
+        "title": "The journey goes on",
+        "text": "A small selection becomes postcards, prints and objects."
+      }
     ],
     "pagesTitle": "Pages from the sketchbook"
   },
-  "journeys": { "title": "My journeys", "intro": "The world, a country, a city, a place, a drawing and its story. The map grows with every trip." },
-  "collections": { "title": "My collections", "intro": "Collections organised by destination and theme." },
-  "shop": { "title": "Shop", "intro": "Postcards, prints, stickers and tote bags born from my sketchbooks. Printed on demand to reduce waste.", "info": "Worldwide shipping. Secure payment. Details on materials and delivery times are on each product page.", "shopNotice": "The online shop is being prepared: soon you will be able to buy directly here." },
+  "journeys": {
+    "title": "My journeys",
+    "intro": "The world, a country, a city, a place, a drawing and its story. The map grows with every trip."
+  },
+  "collections": {
+    "title": "My collections",
+    "intro": "Collections organised by destination and theme."
+  },
+  "shop": {
+    "title": "Shop",
+    "intro": "Postcards, prints, stickers and tote bags born from my sketchbooks. Printed on demand to reduce waste.",
+    "info": "Worldwide shipping. Secure payment. Details on materials and delivery times are on each product page.",
+    "shopNotice": "The online shop is being prepared: soon you will be able to buy directly here."
+  },
   "forShops": {
     "title": "For shops",
     "intro": "Do you run a souvenir shop, a concept store, a bookshop, a museum shop or a gallery? My collections are born in the places I visit and can go back there, to local shops.",
-    "points": [ "Collections dedicated to your city or region", "Trade catalogue and wholesale prices on request", "Local collaborations and partnerships" ],
+    "points": [
+      "Collections dedicated to your city or region",
+      "Trade catalogue and wholesale prices on request",
+      "Local collaborations and partnerships"
+    ],
     "formTitle": "Request the catalogue or get in touch",
-    "shopName": "Shop name", "contactName": "Your name", "email": "Email", "city": "City", "country": "Country", "website": "Website", "interest": "Collections of interest", "message": "Message", "send": "Send request", "sent": "Thank you! I'll get back to you soon.", "error": "Something went wrong. You can email me directly.", "mailFallback": "Your email app will open with the request already filled in."
+    "shopName": "Shop name",
+    "contactName": "Your name",
+    "email": "Email",
+    "city": "City",
+    "country": "Country",
+    "website": "Website",
+    "interest": "Collections of interest",
+    "message": "Message",
+    "send": "Send request",
+    "sent": "Thank you! I'll get back to you soon.",
+    "error": "Something went wrong. You can email me directly.",
+    "mailFallback": "Your email app will open with the request already filled in."
   },
-  "findShop": { "title": "Find a local shop", "intro": "Partner shops where you can find my products in person.", "empty": "The partner shop network is just starting. Do you have a shop and want to be the first?", "cta": "Become a partner shop" },
+  "findShop": {
+    "title": "Find a local shop",
+    "intro": "Partner shops where you can find my products in person.",
+    "empty": "The partner shop network is just starting. Do you have a shop and want to be the first?",
+    "cta": "Become a partner shop"
+  },
   "about": {
     "title": "About",
     "intro": "laBaroudeuse.cg is a personal project born from my travel sketchbooks, my hand-made drawings and the wish to share the places I discover through my creative eye.",
@@ -53,6 +141,12 @@
     ],
     "contact": "Write to me"
   },
-  "footer": { "rights": "All drawings are original and protected by copyright. Reproduction and use for AI training are not permitted.", "contact": "Contact" },
-  "notFound": { "title": "This page stayed in the sketchbook", "back": "Back to home" }
+  "footer": {
+    "rights": "All drawings are original and protected by copyright. Reproduction and use for AI training are not permitted.",
+    "contact": "Contact"
+  },
+  "notFound": {
+    "title": "This page stayed in the sketchbook",
+    "back": "Back to home"
+  }
 }
