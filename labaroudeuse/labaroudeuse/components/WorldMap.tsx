@@ -16,9 +16,9 @@ const MIN_ZOOM = 1;
 const MAX_ZOOM = 5;
 
 const instructions: Record<Locale, string> = {
-  it: "Clicca su una puntina o un Paese e viaggia con me!",
-  fr: "Cliquez sur une épingle ou un pays et voyagez avec moi !",
-  en: "Click a pin or a country and travel with me!",
+  it: "Scegli un Paese sulla mappa o clicca sulla sua puntina qui sotto e viaggia con me!",
+  fr: "Choisissez un pays sur la carte ou cliquez sur sa punaise ci-dessous et voyagez avec moi !",
+  en: "Choose a country on the map or click its pin in the list below and travel with me!",
 };
 
 const controls: Record<Locale, { zoomIn: string; zoomOut: string; reset: string; hint: string }> = {
@@ -57,12 +57,6 @@ export default function WorldMap({ locale }: { locale: Locale }) {
   const path = geoPath(projection);
   const visited = new Map(countries.map((c) => [c.isoNumeric, c]));
   const countryFeatures = new Map(land.features.map((f) => [String(f.id ?? "").padStart(3, "0"), f]));
-  const pins = countries.flatMap((country) => {
-    const countryFeature = countryFeatures.get(country.isoNumeric);
-    if (!countryFeature) return [];
-    const point = projection(geoCentroid(countryFeature));
-    return point ? [{ country, x: point[0], y: point[1] }] : [];
-  });
   const countryList = [...countries].sort((a, b) =>
     tr(a.name, locale).localeCompare(tr(b.name, locale), locale)
   );
@@ -131,15 +125,6 @@ export default function WorldMap({ locale }: { locale: Locale }) {
                 return <path key={i} d={d} className="wm-country" />;
               })}
             </g>
-            {pins.map(({ country, x, y }) => (
-              <Link key={country.slug} href={`/${locale}/journeys/${country.slug}`} aria-label={`${tr(country.name, locale)} — ${instructions[locale]}`}>
-                <g className="wm-map-pin" transform={`translate(${x},${y})`}>
-                  <circle className="wm-pin-target" r="15" />
-                  <text className="wm-pin-emoji" textAnchor="middle" dominantBaseline="central">📍</text>
-                  <title>{tr(country.name, locale)}</title>
-                </g>
-              </Link>
-            ))}
           </g>
         </svg>
         <p className="map-drag-hint">{labels.hint}</p>
