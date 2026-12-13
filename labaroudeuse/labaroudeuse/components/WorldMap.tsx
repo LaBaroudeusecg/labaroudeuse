@@ -11,9 +11,9 @@ const W = 1200;
 const H = 550;
 
 const instructions: Record<Locale, string> = {
-  it: "Clicca su una puntina o su un Paese per esplorare il viaggio.",
-  fr: "Cliquez sur une épingle ou un pays pour découvrir le voyage.",
-  en: "Click a pin or a country to explore the journey.",
+  it: "Clicca su una puntina o un Paese e viaggia con me!",
+  fr: "Cliquez sur une épingle ou un pays et voyagez avec moi !",
+  en: "Click a pin or a country and travel with me!",
 };
 
 export default function WorldMap({ locale }: { locale: Locale }) {
