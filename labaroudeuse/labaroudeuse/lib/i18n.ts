@@ -2,7 +2,7 @@
 // 1) aggiungi il codice qui sotto (es. "en", "de")
 // 2) crea il file messages/<codice>.json copiando messages/it.json
 // 3) aggiungi la traduzione nei file di content/ (campo "<codice>")
-export const locales = ["it", "fr", "en"] as const;
+export const locales = ["fr", "en", "it"] as const;
 export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = "it";
 
