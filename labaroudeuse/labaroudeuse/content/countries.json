@@ -66,8 +66,8 @@
             "image": "",
             "story": {
               "it": "Una mattina presto, prima dei turisti: solo i pittori di Place du Tertre che aprivano i cavalletti e io con il mio taccuino.",
-              "fr": "Un matin très tôt, avant les touristes : seulement les peintres de la place du Tertre qui ouvraient leurs chevalets, et moi avec mon carnet.",
-              "en": "Early one morning, before the tourists: only the painters of Place du Tertre opening their easels, and me with my sketchbook."
+              "fr": "Un matin très tôt, avant les touristes : seulement les peintres de la place du Tertre qui ouvraient leurs chevalets et moi avec mon carnet.",
+              "en": "Early one morning, before the tourists: only the painters of Place du Tertre opening their easels and me with my sketchbook."
             },
             "collection": "parigi"
           }
@@ -104,7 +104,7 @@
             "image": "",
             "story": {
               "it": "Il Château Frontenac tra le foglie d'autunno: ho dovuto disegnare in fretta, le dita gelavano.",
-              "fr": "Le Château Frontenac au milieu des feuilles d'automne : j'ai dû dessiner vite, mes doigts gelaient.",
+              "fr": "Le Château Frontenac au milieu des feuilles d'automne : j'ai dû dessiner vite, mes doigts gelavano.",
               "en": "The Château Frontenac among the autumn leaves: I had to draw fast, my fingers were freezing."
             },
             "collection": "quebec"
@@ -148,6 +148,31 @@
             "collection": "praga"
           }
         ]
+      }
+    ]
+  },
+  {
+    "slug": "ungheria",
+    "isoNumeric": "348",
+    "name": { "it": "Ungheria", "fr": "Hongrie", "en": "Hungary" },
+    "intro": {
+      "it": "Architettura elegante, acque termali e ponti sul Danubio.",
+      "fr": "Une architecture élégante, des eaux thermales et des ponts sur le Danube.",
+      "en": "Elegant architecture, thermal waters and bridges across the Danube."
+    },
+    "cities": [
+      {
+        "slug": "budapest",
+        "name": { "it": "Budapest", "fr": "Budapest", "en": "Budapest" },
+        "lat": 47.4979,
+        "lon": 19.0402,
+        "year": "2025",
+        "intro": {
+          "it": "Una città di contrasti, dove il Danubio unisce Buda e Pest.",
+          "fr": "Une ville de contrastes, où le Danube relie Buda et Pest.",
+          "en": "A city of contrasts, where the Danube connects Buda and Pest."
+        },
+        "places": []
       }
     ]
   }
