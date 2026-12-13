@@ -100,19 +100,28 @@ p { margin: 0 0 1em; }
 .hero-note { position: absolute; right: 2rem; bottom: 1.5rem; font-size: 1.7rem; transform: rotate(-8deg); margin: 0; }
 
 /* Home: mappa */
-.map-section { display: grid; grid-template-columns: 0.9fr 2.8fr 1.1fr; gap: 2rem; padding: 3rem clamp(1rem, 4vw, 3rem); align-items: center; }
+.map-section { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "intro latest" "map map"; gap: 1.5rem 2rem; padding: 3rem clamp(1rem, 4vw, 3rem); align-items: center; }
+.map-intro { grid-area: intro; }
 .map-intro h2 { transform: rotate(-4deg); }
-.map-visual { min-width: 0; width: 100%; }
-.worldmap { width: 100%; height: auto; display: block; }
+.map-visual { grid-area: map; min-width: 0; width: 100%; }
+.map-instruction { margin: 0 0 0.8rem; text-align: center; color: var(--ink-soft); font-family: var(--font-hand), cursive; font-size: clamp(1.15rem, 2vw, 1.5rem); }
+.map-instruction span { font-family: system-ui, sans-serif; }
+.worldmap { width: 100%; height: auto; display: block; overflow: visible; }
 .wm-country { fill: #c9d3c0; stroke: var(--paper); stroke-width: 0.5; opacity: 0.85; }
 .wm-visited { fill: #8fa274; stroke: var(--terracotta); stroke-width: 0.8; cursor: pointer; transition: fill 0.2s; }
 .wm-visited:hover { fill: var(--terracotta); }
-.country-index { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.45rem 0.8rem; margin-top: 1.1rem; padding-top: 1.1rem; border-top: 1px solid var(--line); }
-.country-index a { display: flex; align-items: baseline; justify-content: space-between; gap: 0.35rem; min-width: 0; padding: 0.35rem 0.45rem; color: var(--ink-soft); text-decoration: none; font-size: 0.82rem; line-height: 1.35; border-bottom: 1px solid transparent; transition: color 0.2s, border-color 0.2s; }
-.country-index a span { color: var(--terracotta); font-size: 0.72rem; opacity: 0; transition: opacity 0.2s; }
+.wm-map-pin { cursor: pointer; }
+.wm-pin-target { fill: transparent; stroke: transparent; }
+.wm-pin-emoji { font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; font-size: 25px; paint-order: stroke; stroke: var(--paper); stroke-width: 2px; transition: transform 0.2s; }
+.wm-map-pin:hover .wm-pin-emoji { font-size: 31px; }
+.country-index { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.45rem 0.8rem; margin-top: 1.1rem; padding-top: 1.1rem; border-top: 1px solid var(--line); }
+.country-index a { display: flex; align-items: baseline; justify-content: flex-start; gap: 0.4rem; min-width: 0; padding: 0.35rem 0.45rem; color: var(--ink-soft); text-decoration: none; font-size: 0.86rem; line-height: 1.35; border-bottom: 1px solid transparent; transition: color 0.2s, border-color 0.2s; }
+.country-index-pin { flex: 0 0 auto; font-size: 0.8rem; }
+.country-index-arrow { margin-left: auto; color: var(--terracotta); font-size: 0.72rem; opacity: 0; transition: opacity 0.2s; }
 .country-index a:hover, .country-index a:focus-visible { color: var(--terracotta); border-color: var(--terracotta); outline: none; }
-.country-index a:hover span, .country-index a:focus-visible span { opacity: 1; }
+.country-index a:hover .country-index-arrow, .country-index a:focus-visible .country-index-arrow { opacity: 1; }
 .map-full { padding: 2rem; margin-bottom: 3rem; }
+.latest { grid-area: latest; }
 .latest h3 { display: flex; align-items: center; gap: 0.5rem; font-size: 1.6rem; }
 .latest ul { list-style: none; margin: 0; padding: 0; }
 .latest li a { display: grid; grid-template-columns: 64px 1fr auto; gap: 0.9rem; align-items: center; text-decoration: none; padding: 0.55rem 0; border-bottom: 1px solid var(--line); }
@@ -223,7 +232,8 @@ p { margin: 0 0 1em; }
 
 /* Responsive */
 @media (max-width: 1080px) {
-  .map-section { grid-template-columns: 1fr; }
+  .map-section { grid-template-columns: 1fr; grid-template-areas: "intro" "map" "latest"; }
+  .country-index { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .featured { grid-template-columns: 1fr 1fr; }
   .featured .product-row { grid-column: 1 / -1; }
   .features { grid-template-columns: repeat(3, 1fr); row-gap: 1rem; }
@@ -240,6 +250,7 @@ p { margin: 0 0 1em; }
   .form-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 520px) {
+  .country-index { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .steps { grid-template-columns: 1fr; }
   .features { grid-template-columns: 1fr; }
 }
