@@ -21,7 +21,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <div className="hero-text">
           <h1 className="hand">{t.home.heroTitle}</h1>
           <p>{t.home.heroText}</p>
-          <Link href={`/${locale}/shop`} className="btn btn-light">{t.home.heroCta} <ArrowIcon /></Link>
+          <Link href={`/${locale}/sketchbook`} className="btn btn-light">{t.home.heroCta} <ArrowIcon /></Link>
         </div>
         <div className="hero-book">
           <div className="book">
@@ -34,7 +34,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <section className="story-intro paper">
         <div className="story-intro-art">
           <div className="polaroid tilt-l">
-            <Sketch seed="about" label={t.home.storyEyebrow} sublabel={siteBrandFallback} />
+            <Sketch seed="about" label={t.home.storyEyebrow} sublabel="laBaroudeuse.cg" />
           </div>
         </div>
         <div className="story-intro-copy">
