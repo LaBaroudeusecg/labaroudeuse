@@ -1,6 +1,6 @@
 // Mappa del mondo disegnata al momento della pubblicazione (nessun servizio esterno).
 // I Paesi presenti in content/countries.json sono colorati e cliccabili.
-import { geoEqualEarth, geoPath } from "d3-geo";
+import { geoEqualEarth, geoPath, geoCentroid } from "d3-geo";
 import { feature } from "topojson-client";
 import type { Topology, GeometryCollection } from "topojson-specification";
 import world from "world-atlas/countries-110m.json";
@@ -47,12 +47,20 @@ export default function WorldMap({ locale }: { locale: Locale }) {
   const land = { ...all, features: all.features.filter((f) => f.id !== "010") };
   const projection = geoEqualEarth().fitExtent([[10, 10], [W - 10, H - 10]], land);
   const path = geoPath(projection);
-  const pins = countries.flatMap((c) =>
-    c.cities.flatMap((city) => {
-      const p = projection([city.lon, city.lat]);
-      return p ? [{ key: `${c.slug}-${city.slug}`, href: `/${locale}/journeys/${c.slug}/${city.slug}`, x: p[0], y: p[1], text: tr(city.name, locale) }] : [];
-    })
-  );
+  // Una sola etichetta per Paese, posizionata vicino al centro geografico del suo territorio.
+  const countryFeatures = new Map(land.features.map((f) => [String(f.id ?? "").padStart(3, "0"), f]));
+  const pins = countries.flatMap((country) => {
+    const countryFeature = countryFeatures.get(country.isoNumeric);
+    if (!countryFeature) return [];
+    const p = projection(geoCentroid(countryFeature));
+    return p ? [{
+      key: country.slug,
+      href: `/${locale}/journeys/${country.slug}`,
+      x: p[0],
+      y: p[1],
+      text: tr(country.name, locale),
+    }] : [];
+  });
   const labels = placeLabels(pins);
   const visited = new Map(countries.map((c) => [c.isoNumeric, c]));
 
