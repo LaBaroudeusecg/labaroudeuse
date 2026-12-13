@@ -31,6 +31,20 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         </div>
       </section>
 
+      <section className="story-intro paper">
+        <div className="story-intro-art">
+          <div className="polaroid tilt-l">
+            <Sketch seed="about" label={t.home.storyEyebrow} sublabel={siteBrandFallback} />
+          </div>
+        </div>
+        <div className="story-intro-copy">
+          <span className="eyebrow">{t.home.storyEyebrow}</span>
+          <h2 className="hand big">{t.home.storyTitle}</h2>
+          <p>{t.home.storyText}</p>
+          <Link href={`/${locale}/sketchbook`} className="btn btn-outline">{t.home.storyCta} <ArrowIcon /></Link>
+        </div>
+      </section>
+
       <section className="map-section paper">
         <div className="map-intro">
           <h2 className="hand big">{t.home.mapTitle}</h2>
