@@ -7,11 +7,11 @@ import { PlaneIcon } from "./Icons";
 
 export function navItems(locale: Locale, t: Dictionary) {
   return [
+    { href: `/${locale}`, label: t.nav.home },
     { href: `/${locale}/sketchbook`, label: t.nav.sketchbook },
     { href: `/${locale}/journeys`, label: t.nav.journeys },
     { href: `/${locale}/collections`, label: t.nav.collections },
     { href: `/${locale}/shop`, label: t.nav.shop },
-    { href: `/${locale}/for-shops`, label: t.nav.forShops },
     { href: `/${locale}/about`, label: t.nav.about },
   ];
 }
@@ -27,7 +27,7 @@ export default function Header({ locale, t }: { locale: Locale; t: Dictionary })
           <span className="brand-sig">{site.signature}</span>
         </span>
       </Link>
-      <nav className="nav-desktop">
+      <nav className="nav-desktop" aria-label="Main navigation">
         {items.map((i) => (
           <Link key={i.href} href={i.href}>{i.label}</Link>
         ))}
@@ -39,6 +39,7 @@ export default function Header({ locale, t }: { locale: Locale; t: Dictionary })
           {items.map((i) => (
             <Link key={i.href} href={i.href}>{i.label}</Link>
           ))}
+          <Link href={`/${locale}/for-shops`}>{t.nav.forShops}</Link>
           <Link href={`/${locale}/find-a-shop`}>{t.nav.findShop}</Link>
         </nav>
       </details>
