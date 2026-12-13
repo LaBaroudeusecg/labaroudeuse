@@ -21,7 +21,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <div className="hero-text">
           <h1 className="hand">{t.home.heroTitle}</h1>
           <p>{t.home.heroText}</p>
-          <Link href={`/${locale}/sketchbook`} className="btn btn-light">{t.home.heroCta} <ArrowIcon /></Link>
+          <Link href={`/${locale}/about`} className="btn btn-light">{t.home.heroCta} <ArrowIcon /></Link>
         </div>
         <div className="hero-book">
           <div className="book">
@@ -41,7 +41,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           <span className="eyebrow">{t.home.storyEyebrow}</span>
           <h2 className="hand big">{t.home.storyTitle}</h2>
           <p>{t.home.storyText}</p>
-          <Link href={`/${locale}/sketchbook`} className="btn btn-outline">{t.home.storyCta} <ArrowIcon /></Link>
+          <Link href={`/${locale}/about`} className="btn btn-outline">{t.home.storyCta} <ArrowIcon /></Link>
         </div>
       </section>
 
@@ -49,7 +49,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <div className="map-intro">
           <h2 className="hand big">{t.home.mapTitle}</h2>
           <p>{t.home.mapText}</p>
-          <Link href={`/${locale}/journeys`} className="btn btn-outline">{t.home.mapCta} <ArrowIcon /></Link>
+          <Link href={`/${locale}/about#my-journeys`} className="btn btn-outline">{t.home.mapCta} <ArrowIcon /></Link>
         </div>
         <WorldMap locale={locale} />
         <aside className="latest">
