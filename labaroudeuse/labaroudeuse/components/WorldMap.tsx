@@ -102,9 +102,10 @@ export default function WorldMap({ locale }: { locale: Locale }) {
           }}
         >
           <defs>
-            <filter id="wm-rough">
-              <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="3" />
-              <feDisplacementMap in="SourceGraphic" scale="4" />
+            <filter id="wm-rough" x="-2%" y="-2%" width="104%" height="104%">
+              <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="3" seed="8" result="paperGrain" />
+              <feDisplacementMap in="SourceGraphic" in2="paperGrain" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="softEdges" />
+              <feGaussianBlur in="softEdges" stdDeviation="0.22" />
             </filter>
           </defs>
           <g transform={`translate(${pan.x} ${pan.y}) translate(${W / 2} ${H / 2}) scale(${zoom}) translate(${-W / 2} ${-H / 2})`}>
