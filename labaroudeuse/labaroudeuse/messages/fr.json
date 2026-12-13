@@ -2,7 +2,7 @@
   "nav": {
     "home": "Accueil",
     "sketchbook": "Mon carnet de voyage",
-    "journeys": "Mes voyages",
+    "journeys": "Mes vadrouilles",
     "collections": "Collections",
     "shop": "Boutique",
     "forShops": "Pour les boutiques",
@@ -90,7 +90,7 @@
     "pagesTitle": "Pages du carnet"
   },
   "journeys": {
-    "title": "Mes voyages",
+    "title": "Mes vadrouilles",
     "intro": "Le monde, un pays, une ville, un lieu, un dessin et son histoire. La carte grandit à chaque voyage."
   },
   "collections": {
