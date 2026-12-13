@@ -8,7 +8,8 @@ import { PlaneIcon } from "./Icons";
 export function navItems(locale: Locale, t: Dictionary) {
   return [
     { href: `/${locale}`, label: t.nav.home },
-    { href: `/${locale}/about`, label: t.nav.about },
+    { href: `/${locale}/about`, label: t.nav.sketchbook },
+    { href: `/${locale}/journeys`, label: t.nav.journeys },
     { href: `/${locale}/collections`, label: t.nav.collections },
     { href: `/${locale}/shop`, label: t.nav.shop },
   ];
