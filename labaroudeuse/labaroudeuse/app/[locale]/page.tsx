@@ -49,7 +49,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <div className="map-intro">
           <h2 className="hand big">{t.home.mapTitle}</h2>
           <p>{t.home.mapText}</p>
-          <Link href={`/${locale}/about#my-journeys`} className="btn btn-outline">{t.home.mapCta} <ArrowIcon /></Link>
+          <Link href={`/${locale}/journeys`} className="btn btn-outline">{t.home.mapCta} <ArrowIcon /></Link>
         </div>
         <WorldMap locale={locale} />
         <aside className="latest">
