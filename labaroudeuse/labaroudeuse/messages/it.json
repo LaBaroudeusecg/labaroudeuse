@@ -2,7 +2,7 @@
   "nav": {
     "home": "Home",
     "sketchbook": "Il mio diario di viaggio",
-    "journeys": "I miei viaggi",
+    "journeys": "Le mie avventure",
     "collections": "Collezioni",
     "shop": "Negozio",
     "forShops": "Per i negozi",
@@ -90,7 +90,7 @@
     "pagesTitle": "Pagine dal taccuino"
   },
   "journeys": {
-    "title": "I miei viaggi",
+    "title": "Le mie avventure",
     "intro": "Il mondo, un Paese, una città, un luogo, un disegno e la sua storia. La mappa cresce a ogni viaggio."
   },
   "collections": {
