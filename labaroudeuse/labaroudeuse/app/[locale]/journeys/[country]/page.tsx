@@ -4,7 +4,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import Sketch from "@/components/Sketch";
 import Breadcrumb from "@/components/Breadcrumb";
-import { countries, getCountry } from "@/lib/content";
+import { countries, getCountry, countryFlag } from "@/lib/content";
 import { readParams } from "@/lib/params";
 import { isLocale, locales, tr } from "@/lib/i18n";
 
@@ -26,9 +26,9 @@ export default async function CountryPage({ params }: { params: Params }) {
   if (!country) notFound();
   return (
     <div className="page">
-      <Breadcrumb items={[{ href: `/${locale}/journeys`, label: t.journeys.title }, { label: tr(country.name, locale) }]} />
+      <Breadcrumb items={[{ href: `/${locale}/journeys`, label: t.journeys.title }, { label: `${countryFlag(country)} ${tr(country.name, locale)}` }]} />
       <header className="page-head">
-        <h1>{tr(country.name, locale)}</h1>
+        <h1><span aria-hidden="true">{countryFlag(country)} </span>{tr(country.name, locale)}</h1>
         {country.period && <p className="small muted">{country.period}</p>}
         <p className="lead">{tr(country.intro, locale)}</p>
       </header>
