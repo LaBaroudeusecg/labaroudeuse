@@ -29,6 +29,7 @@ export default async function CountryPage({ params }: { params: Params }) {
       <Breadcrumb items={[{ href: `/${locale}/journeys`, label: t.journeys.title }, { label: tr(country.name, locale) }]} />
       <header className="page-head">
         <h1>{tr(country.name, locale)}</h1>
+        {country.period && <p className="small muted">{country.period}</p>}
         <p className="lead">{tr(country.intro, locale)}</p>
       </header>
       <h2 className="hand big">{t.common.cities}</h2>
