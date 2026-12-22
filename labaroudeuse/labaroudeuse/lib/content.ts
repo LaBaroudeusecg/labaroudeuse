@@ -68,6 +68,22 @@ export type PartnerShop = {
 
 export const site = siteData as { brand: string; signature: string; email: string; instagram: string; quote: Localized };
 export const countries = countriesData as Country[];
+const countryAlpha2: Record<string, string> = {
+  "233": "EE", "578": "NO", "246": "FI", "752": "SE", "428": "LV",
+  "208": "DK", "440": "LT", "348": "HU", "276": "DE", "703": "SK",
+  "040": "AT", "124": "CA", "528": "NL", "203": "CZ", "705": "SI",
+  "250": "FR", "356": "IN", "616": "PL", "642": "RO", "840": "US",
+  "826": "GB", "372": "IE",
+};
+
+/** Drapeau emoji du pays à partir de son code ISO numérique. */
+export function countryFlag(country: Pick<Country, "isoNumeric">): string {
+  const code = countryAlpha2[country.isoNumeric];
+  return code
+    ? String.fromCodePoint(...[...code].map((letter) => 127397 + letter.charCodeAt(0)))
+    : "";
+}
+
 export const collections = collectionsData as Collection[];
 export const products = productsData as Product[];
 export const partnerShops = shopsData as PartnerShop[];
