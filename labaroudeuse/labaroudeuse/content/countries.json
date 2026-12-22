@@ -492,7 +492,8 @@
       "fr": "Lacs alpins, montagnes et petites villes pleines de charme.",
       "en": "Alpine lakes, mountains and charming little towns."
     },
-    "cities": []
+    "cities": [],
+    "period": "April 2025"
   },
   {
     "slug": "india",
@@ -507,6 +508,7 @@
       "fr": "Couleurs, saveurs et paysages d'une incroyable diversité.",
       "en": "Colours, flavours and landscapes of extraordinary diversity."
     },
-    "cities": []
+    "cities": [],
+    "period": "Dec 2024"
   }
 ]
