@@ -485,3 +485,15 @@ body {
     margin-top: 0;
   }
 }
+
+
+/* Keep every latest-journey thumbnail in the same square frame */
+.latest .thumb {
+  display: block;
+  width: 64px;
+  height: 64px;
+  min-width: 64px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  box-sizing: border-box;
+}
