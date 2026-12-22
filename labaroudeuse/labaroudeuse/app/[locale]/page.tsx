@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import Sketch from "@/components/Sketch";
 import WorldMap from "@/components/WorldMap";
 import { ProductCard } from "@/components/Cards";
@@ -60,9 +61,9 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               return (
                 <li key={city.slug}>
                   <Link href={`/${locale}/journeys/${country.slug}/${city.slug}`}>
-                    <Sketch seed={col?.slug ?? city.slug} className="thumb" image={city.places[0]?.image} />
+                    {city.postcardFrontImage ? <Image src={city.postcardFrontImage} alt={`${tr(city.name, locale)} postcard illustration`} width={251} height={354} className="thumb" /> : <Sketch seed={col?.slug ?? city.slug} className="thumb" image={city.places[0]?.image} />}
                     <span>
-                      <strong>{tr(city.name, locale)}, {tr(country.name, locale)}</strong>
+                      <strong>{tr(city.name, locale)}, {tr(country.name, locale)}{city.year ? ` · ${city.year}` : ""}</strong>
                       {col && <small>{t.common.collection} {col.number}</small>}
                     </span>
                     <span aria-hidden>›</span>
