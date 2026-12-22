@@ -23,6 +23,8 @@ export type City = {
   year: string;
   intro: Localized;
   places: Place[];
+  postcardFrontImage?: string;
+  postcardBackImage?: string;
 };
 export type Country = {
   slug: string;
