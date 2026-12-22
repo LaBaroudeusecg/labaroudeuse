@@ -7,7 +7,7 @@ import { feature } from "topojson-client";
 import type { Topology, GeometryCollection } from "topojson-specification";
 import world from "world-atlas/countries-110m.json";
 import Link from "next/link";
-import { countries } from "@/lib/content";
+import { countries, countryFlag } from "@/lib/content";
 import { tr, type Locale } from "@/lib/i18n";
 
 const W = 1200;
