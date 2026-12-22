@@ -31,6 +31,7 @@ export type Country = {
   isoNumeric: string;
   name: Localized;
   intro: Localized;
+  period?: string;
   cities: City[];
 };
 export type Collection = {
