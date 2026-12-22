@@ -4,7 +4,7 @@ import Sketch from "@/components/Sketch";
 import WorldMap from "@/components/WorldMap";
 import { ProductCard } from "@/components/Cards";
 import { AirplaneIcon, ArrowIcon, CompassIcon, HeartIcon, LeafIcon, ShopIcon, SproutIcon } from "@/components/Icons";
-import { allCities, collections, placeOfCollection, productsOf } from "@/lib/content";
+import { allCities, collections, latestTripDate, placeOfCollection, productsOf } from "@/lib/content";
 import { readParams } from "@/lib/params";
 import { tr } from "@/lib/i18n";
 
@@ -64,7 +64,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                     {city.postcardFrontImage ? <Image src={city.postcardFrontImage} alt={`${tr(city.name, locale)} postcard illustration`} width={251} height={354} className="thumb" unoptimized /> : <Sketch seed={col?.slug ?? city.slug} className="thumb" image={city.places[0]?.image} />}
                     <span>
                       <strong>{tr(city.name, locale)}, {tr(country.name, locale)}</strong>
-                      {city.year && <small>{city.year}</small>}
+                      {latestTripDate(country, city) && <small>{latestTripDate(country, city)}</small>}
                       {col && <small>{t.common.collection} {col.number}</small>}
                     </span>
                     <span aria-hidden>›</span>
