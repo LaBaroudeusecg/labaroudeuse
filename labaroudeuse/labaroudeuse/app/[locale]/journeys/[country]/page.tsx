@@ -34,7 +34,7 @@ export default async function CountryPage({ params }: { params: Params }) {
       <div className="grid-cards">
         {country.cities.map((city) => (
           <Link key={city.slug} href={`/${locale}/journeys/${country.slug}/${city.slug}`} className="collection-card">
-            <div className="polaroid"><Sketch seed={city.slug} label={tr(city.name, locale)} sublabel={city.year} image={city.places[0]?.image} /></div>
+            <div className="polaroid"><Sketch seed={city.slug} label={tr(city.name, locale)} sublabel={city.year} image={city.postcardFrontImage ?? city.places[0]?.image} /></div>
             <h3>{tr(city.name, locale)}</h3>
             <p>{tr(city.intro, locale)}</p>
           </Link>
