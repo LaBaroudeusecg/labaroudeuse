@@ -1,104 +1,35 @@
 [
   {
-    "slug": "estonia",
-    "isoNumeric": "233",
+    "slug": "ireland",
+    "isoNumeric": "372",
     "name": {
-      "it": "Estonia",
-      "fr": "Estonie",
-      "en": "Estonia"
+      "it": "Irlanda",
+      "fr": "Irlande",
+      "en": "Ireland"
     },
     "intro": {
-      "it": "Foreste, mare del Nord e città medievali: il primo capitolo del mio taccuino.",
-      "fr": "Forêts, mer Baltique et villes médiévales : le premier chapitre de mon carnet.",
-      "en": "Forests, the Baltic sea and medieval towns: the first chapter of my sketchbook."
+      "it": "Paesaggi verdi, coste selvagge e città piene di carattere.",
+      "fr": "Paysages verdoyants, côtes sauvages et villes pleines de caractère.",
+      "en": "Green landscapes, wild coastlines and cities full of character."
     },
-    "cities": [
-      {
-        "slug": "tallinn",
-        "name": {
-          "it": "Tallinn",
-          "fr": "Tallinn",
-          "en": "Tallinn"
-        },
-        "lat": 59.437,
-        "lon": 24.7536,
-        "year": "2025–2027",
-        "intro": {
-          "it": "Strade di ciottoli, tetti colorati, torri medievali e una brezza di mare.",
-          "fr": "Ruelles pavées, toits colorés, tours médiévales et une brise marine.",
-          "en": "Cobblestone streets, colourful rooftops, medieval towers and a sea breeze."
-        },
-        "places": [
-          {
-            "slug": "centro-storico",
-            "name": {
-              "it": "Il centro storico",
-              "fr": "La vieille ville",
-              "en": "The Old Town"
-            },
-            "date": "12.06.2024",
-            "image": "",
-            "story": {
-              "it": "Ho disegnato questa vista seduta su un muretto di Toompea, mentre le campane suonavano mezzogiorno. I tetti rossi sembravano non finire mai, e il mare in fondo cambiava colore ogni dieci minuti.",
-              "fr": "J'ai dessiné cette vue assise sur un muret de Toompea, pendant que les cloches sonnaient midi. Les toits rouges semblaient ne jamais finir, et la mer au loin changeait de couleur toutes les dix minutes.",
-              "en": "I drew this view sitting on a little wall in Toompea while the bells rang noon. The red roofs seemed endless, and the sea in the distance changed colour every ten minutes."
-            },
-            "collection": "tallinn"
-          }
-        ]
-      }
-    ],
-    "period": "2025–2027"
+    "cities": [],
+    "period": "2019"
   },
   {
-    "slug": "francia",
-    "isoNumeric": "250",
+    "slug": "england",
+    "isoNumeric": "826",
     "name": {
-      "it": "Francia",
-      "fr": "France",
-      "en": "France"
+      "it": "Inghilterra",
+      "fr": "Angleterre",
+      "en": "England"
     },
     "intro": {
-      "it": "Caffè, boulevard e luce dorata sui tetti di zinco.",
-      "fr": "Cafés, boulevards et lumière dorée sur les toits en zinc.",
-      "en": "Cafés, boulevards and golden light on zinc rooftops."
+      "it": "Villages de pierre, villes culturelles et paysages verdoyants.",
+      "fr": "Villages de pierre, villes culturelles et paysages verdoyants.",
+      "en": "Stone villages, cultural cities and rolling green landscapes."
     },
-    "cities": [
-      {
-        "slug": "parigi",
-        "name": {
-          "it": "Parigi",
-          "fr": "Paris",
-          "en": "Paris"
-        },
-        "lat": 48.8566,
-        "lon": 2.3522,
-        "year": "2024",
-        "intro": {
-          "it": "Una città da disegnare lentamente, un caffè alla volta.",
-          "fr": "Une ville à dessiner lentement, un café à la fois.",
-          "en": "A city to draw slowly, one coffee at a time."
-        },
-        "places": [
-          {
-            "slug": "montmartre",
-            "name": {
-              "it": "Montmartre",
-              "fr": "Montmartre",
-              "en": "Montmartre"
-            },
-            "date": "03.09.2024",
-            "image": "",
-            "story": {
-              "it": "Una mattina presto, prima dei turisti: solo i pittori di Place du Tertre che aprivano i cavalletti e io con il mio taccuino.",
-              "fr": "Un matin très tôt, avant les touristes : seulement les peintres de la place du Tertre qui ouvraient leurs chevalets et moi avec mon carnet.",
-              "en": "Early one morning, before the tourists: only the painters of Place du Tertre opening their easels and me with my sketchbook."
-            },
-            "collection": "parigi"
-          }
-        ]
-      }
-    ]
+    "cities": [],
+    "period": "2021–2022"
   },
   {
     "slug": "canada",
@@ -152,6 +83,172 @@
     "period": "2022–2024"
   },
   {
+    "slug": "usa",
+    "isoNumeric": "840",
+    "name": {
+      "it": "Stati Uniti",
+      "fr": "États-Unis",
+      "en": "United States"
+    },
+    "intro": {
+      "it": "Grandi città, paesaggi sconfinati e mille façons de voyager.",
+      "fr": "Grandes villes, paysages immenses et mille façons de voyager.",
+      "en": "Big cities, vast landscapes and a thousand ways to travel."
+    },
+    "cities": [
+      {
+        "slug": "new-york-city",
+        "name": {
+          "it": "New York City",
+          "fr": "New York City",
+          "en": "New York City"
+        },
+        "lat": 40.7128,
+        "lon": -74.006,
+        "year": "Dec 2023",
+        "intro": {
+          "it": "Grattacieli, strade animate e scorci urbani da raccogliere nel mio taccuino.",
+          "fr": "Gratte-ciel, rues animées et scènes urbaines à collectionner dans mon carnet.",
+          "en": "Skyscrapers, lively streets and city scenes to collect in my travel sketchbook."
+        },
+        "places": [],
+        "postcardFrontImage": "/postcards/new-york-city-front.svg",
+        "postcardBackImage": "/postcards/new-york-city-back.svg"
+      }
+    ],
+    "period": "Dec 2023"
+  },
+  {
+    "slug": "ungheria",
+    "isoNumeric": "348",
+    "name": {
+      "it": "Ungheria",
+      "fr": "Hongrie",
+      "en": "Hungary"
+    },
+    "intro": {
+      "it": "Architettura elegante, acque termali e ponti sul Danubio.",
+      "fr": "Une architecture élégante, des eaux thermales et des ponts sur le Danube.",
+      "en": "Elegant architecture, thermal waters and bridges across the Danube."
+    },
+    "cities": [
+      {
+        "slug": "budapest",
+        "name": {
+          "it": "Budapest",
+          "fr": "Budapest",
+          "en": "Budapest"
+        },
+        "lat": 47.4979,
+        "lon": 19.0402,
+        "year": "2024–2025",
+        "intro": {
+          "it": "Una città di contrasti, dove il Danubio unisce Buda e Pest.",
+          "fr": "Une ville de contrastes, où le Danube relie Buda et Pest.",
+          "en": "A city of contrasts, where the Danube connects Buda and Pest."
+        },
+        "places": []
+      }
+    ],
+    "period": "2024–2025"
+  },
+  {
+    "slug": "germany",
+    "isoNumeric": "276",
+    "name": {
+      "it": "Germania",
+      "fr": "Allemagne",
+      "en": "Germany"
+    },
+    "intro": {
+      "it": "Città vivaci, foreste e tradizioni tra regioni diverse.",
+      "fr": "Villes animées, forêts et traditions au fil de régions variées.",
+      "en": "Lively cities, forests and traditions across diverse regions."
+    },
+    "cities": [],
+    "period": "2024–2025"
+  },
+  {
+    "slug": "slovakia",
+    "isoNumeric": "703",
+    "name": {
+      "it": "Slovacchia",
+      "fr": "Slovaquie",
+      "en": "Slovakia"
+    },
+    "intro": {
+      "it": "Montagne, borghi storici e castelli tra i Carpazi.",
+      "fr": "Montagnes, villages historiques et châteaux au cœur des Carpates.",
+      "en": "Mountains, historic towns and castles in the heart of the Carpathians."
+    },
+    "cities": [],
+    "period": "2024–2025"
+  },
+  {
+    "slug": "austria",
+    "isoNumeric": "040",
+    "name": {
+      "it": "Austria",
+      "fr": "Autriche",
+      "en": "Austria"
+    },
+    "intro": {
+      "it": "Alpi, laghi e città eleganti tra montagne e musique.",
+      "fr": "Alpes, lacs et villes élégantes entre montagnes et musique.",
+      "en": "Alps, lakes and elegant cities among mountains and music."
+    },
+    "cities": [],
+    "period": "2024–2025"
+  },
+  {
+    "slug": "romania",
+    "isoNumeric": "642",
+    "name": {
+      "it": "Romania",
+      "fr": "Roumanie",
+      "en": "Romania"
+    },
+    "intro": {
+      "it": "Castelli, montagne e paesaggi leggendari nel cuore della Transilvania.",
+      "fr": "Châteaux, montagnes et paysages légendaires au cœur de la Transylvanie.",
+      "en": "Castles, mountains and legendary landscapes in the heart of Transylvania."
+    },
+    "cities": [],
+    "period": "Oct 2024"
+  },
+  {
+    "slug": "poland",
+    "isoNumeric": "616",
+    "name": {
+      "it": "Polonia",
+      "fr": "Pologne",
+      "en": "Poland"
+    },
+    "intro": {
+      "it": "Places historiques, villes créatives et grands espaces naturels.",
+      "fr": "Places historiques, villes créatives et grands espaces naturels.",
+      "en": "Historic squares, creative cities and wide open natural spaces."
+    },
+    "cities": [],
+    "period": "Dec 2024"
+  },
+  {
+    "slug": "india",
+    "isoNumeric": "356",
+    "name": {
+      "it": "India",
+      "fr": "Inde",
+      "en": "India"
+    },
+    "intro": {
+      "it": "Couleurs, saveurs et paysages d'une incroyable diversité.",
+      "fr": "Couleurs, saveurs et paysages d'une incroyable diversité.",
+      "en": "Colours, flavours and landscapes of extraordinary diversity."
+    },
+    "cities": [],
+    "period": "Dec 2024"
+  },
+  {
     "slug": "repubblica-ceca",
     "isoNumeric": "203",
     "name": {
@@ -203,86 +300,87 @@
     "period": "Jan 2025"
   },
   {
-    "slug": "ungheria",
-    "isoNumeric": "348",
+    "slug": "slovenia",
+    "isoNumeric": "705",
     "name": {
-      "it": "Ungheria",
-      "fr": "Hongrie",
-      "en": "Hungary"
+      "it": "Slovenia",
+      "fr": "Slovénie",
+      "en": "Slovenia"
     },
     "intro": {
-      "it": "Architettura elegante, acque termali e ponti sul Danubio.",
-      "fr": "Une architecture élégante, des eaux thermales et des ponts sur le Danube.",
-      "en": "Elegant architecture, thermal waters and bridges across the Danube."
+      "it": "Lacs alpins, montagnes et petites villes pleines de charme.",
+      "fr": "Lacs alpins, montagnes et petites villes pleines de charme.",
+      "en": "Alpine lakes, mountains and charming little towns."
+    },
+    "cities": [],
+    "period": "April 2025"
+  },
+  {
+    "slug": "netherlands",
+    "isoNumeric": "528",
+    "name": {
+      "it": "Paesi Bassi",
+      "fr": "Pays-Bas",
+      "en": "Netherlands"
+    },
+    "intro": {
+      "it": "Canaux, maisons étroites et routes à vélo à travers les polders.",
+      "fr": "Canaux, maisons étroites et itinéraires à vélo à travers les polders.",
+      "en": "Canals, narrow houses and cycling routes across the lowlands."
+    },
+    "cities": [],
+    "period": "Nov 2025"
+  },
+  {
+    "slug": "estonia",
+    "isoNumeric": "233",
+    "name": {
+      "it": "Estonia",
+      "fr": "Estonie",
+      "en": "Estonia"
+    },
+    "intro": {
+      "it": "Foreste, mare del Nord e città medievali: il primo capitolo del mio taccuino.",
+      "fr": "Forêts, mer Baltique et villes médiévales : le premier chapitre de mon carnet.",
+      "en": "Forests, the Baltic sea and medieval towns: the first chapter of my sketchbook."
     },
     "cities": [
       {
-        "slug": "budapest",
+        "slug": "tallinn",
         "name": {
-          "it": "Budapest",
-          "fr": "Budapest",
-          "en": "Budapest"
+          "it": "Tallinn",
+          "fr": "Tallinn",
+          "en": "Tallinn"
         },
-        "lat": 47.4979,
-        "lon": 19.0402,
-        "year": "2024–2025",
+        "lat": 59.437,
+        "lon": 24.7536,
+        "year": "2025–2027",
         "intro": {
-          "it": "Una città di contrasti, dove il Danubio unisce Buda e Pest.",
-          "fr": "Une ville de contrastes, où le Danube relie Buda et Pest.",
-          "en": "A city of contrasts, where the Danube connects Buda and Pest."
+          "it": "Strade di ciottoli, tetti colorati, torri medievali e una brezza di mare.",
+          "fr": "Ruelles pavées, toits colorés, tours médiévales et une brise marine.",
+          "en": "Cobblestone streets, colourful rooftops, medieval towers and a sea breeze."
         },
-        "places": []
+        "places": [
+          {
+            "slug": "centro-storico",
+            "name": {
+              "it": "Il centro storico",
+              "fr": "La vieille ville",
+              "en": "The Old Town"
+            },
+            "date": "12.06.2024",
+            "image": "",
+            "story": {
+              "it": "Ho disegnato questa vista seduta su un muretto di Toompea, mentre le campane suonavano mezzogiorno. I tetti rossi sembravano non finire mai, e il mare in fondo cambiava colore ogni dieci minuti.",
+              "fr": "J'ai dessiné cette vue assise sur un muret de Toompea, pendant que les cloches sonnaient midi. Les toits rouges semblaient ne jamais finir, et la mer au loin changeait de couleur toutes les dix minutes.",
+              "en": "I drew this view sitting on a little wall in Toompea while the bells rang noon. The red roofs seemed endless, and the sea in the distance changed colour every ten minutes."
+            },
+            "collection": "tallinn"
+          }
+        ]
       }
     ],
-    "period": "2024–2025"
-  },
-  {
-    "slug": "romania",
-    "isoNumeric": "642",
-    "name": {
-      "it": "Romania",
-      "fr": "Roumanie",
-      "en": "Romania"
-    },
-    "intro": {
-      "it": "Castelli, montagne e paesaggi leggendari nel cuore della Transilvania.",
-      "fr": "Châteaux, montagnes et paysages légendaires au cœur de la Transylvanie.",
-      "en": "Castles, mountains and legendary landscapes in the heart of Transylvania."
-    },
-    "cities": [],
-    "period": "Oct 2024"
-  },
-  {
-    "slug": "germany",
-    "isoNumeric": "276",
-    "name": {
-      "it": "Germania",
-      "fr": "Allemagne",
-      "en": "Germany"
-    },
-    "intro": {
-      "it": "Città vivaci, foreste e tradizioni tra regioni diverse.",
-      "fr": "Villes animées, forêts et traditions au fil de régions variées.",
-      "en": "Lively cities, forests and traditions across diverse regions."
-    },
-    "cities": [],
-    "period": "2024–2025"
-  },
-  {
-    "slug": "slovakia",
-    "isoNumeric": "703",
-    "name": {
-      "it": "Slovacchia",
-      "fr": "Slovaquie",
-      "en": "Slovakia"
-    },
-    "intro": {
-      "it": "Montagne, borghi storici e castelli tra i Carpazi.",
-      "fr": "Montagnes, villages historiques et châteaux au cœur des Carpates.",
-      "en": "Mountains, historic towns and castles in the heart of the Carpathians."
-    },
-    "cities": [],
-    "period": "2024–2025"
+    "period": "2025–2027"
   },
   {
     "slug": "norway",
@@ -333,41 +431,6 @@
     "period": "2025–2027"
   },
   {
-    "slug": "usa",
-    "isoNumeric": "840",
-    "name": {
-      "it": "Stati Uniti",
-      "fr": "États-Unis",
-      "en": "United States"
-    },
-    "intro": {
-      "it": "Grandi città, paesaggi sconfinati e mille façons de voyager.",
-      "fr": "Grandes villes, paysages immenses et mille façons de voyager.",
-      "en": "Big cities, vast landscapes and a thousand ways to travel."
-    },
-    "cities": [
-      {
-        "slug": "new-york-city",
-        "name": {
-          "it": "New York City",
-          "fr": "New York City",
-          "en": "New York City"
-        },
-        "lat": 40.7128,
-        "lon": -74.006,
-        "year": "Dec 2023",
-        "intro": {
-          "it": "Grattacieli, strade animate e scorci urbani da raccogliere nel mio taccuino.",
-          "fr": "Gratte-ciel, rues animées et scènes urbaines à collectionner dans mon carnet.",
-          "en": "Skyscrapers, lively streets and city scenes to collect in my travel sketchbook."
-        },
-        "places": [],
-        "postcardFrontImage": "/postcards/new-york-city-front.svg",
-        "postcardBackImage": "/postcards/new-york-city-back.svg"
-      }
-    ]
-  },
-  {
     "slug": "latvia",
     "isoNumeric": "428",
     "name": {
@@ -382,38 +445,6 @@
     },
     "cities": [],
     "period": "2025–2027"
-  },
-  {
-    "slug": "austria",
-    "isoNumeric": "040",
-    "name": {
-      "it": "Austria",
-      "fr": "Autriche",
-      "en": "Austria"
-    },
-    "intro": {
-      "it": "Alpi, laghi e città eleganti tra montagne e musique.",
-      "fr": "Alpes, lacs et villes élégantes entre montagnes et musique.",
-      "en": "Alps, lakes and elegant cities among mountains and music."
-    },
-    "cities": [],
-    "period": "2024–2025"
-  },
-  {
-    "slug": "denmark",
-    "isoNumeric": "208",
-    "name": {
-      "it": "Danimarca",
-      "fr": "Danemark",
-      "en": "Denmark"
-    },
-    "intro": {
-      "it": "Porti colorati, design nordico e cultura della bicicletta.",
-      "fr": "Ports colorés, design nordique et culture du vélo.",
-      "en": "Colourful harbours, Nordic design and a love of cycling."
-    },
-    "cities": [],
-    "period": "Oct 2026"
   },
   {
     "slug": "lithuania",
@@ -432,83 +463,69 @@
     "period": "April 2026"
   },
   {
-    "slug": "poland",
-    "isoNumeric": "616",
+    "slug": "denmark",
+    "isoNumeric": "208",
     "name": {
-      "it": "Polonia",
-      "fr": "Pologne",
-      "en": "Poland"
+      "it": "Danimarca",
+      "fr": "Danemark",
+      "en": "Denmark"
     },
     "intro": {
-      "it": "Places historiques, villes créatives et grands espaces naturels.",
-      "fr": "Places historiques, villes créatives et grands espaces naturels.",
-      "en": "Historic squares, creative cities and wide open natural spaces."
+      "it": "Porti colorati, design nordico e cultura della bicicletta.",
+      "fr": "Ports colorés, design nordique et culture du vélo.",
+      "en": "Colourful harbours, Nordic design and a love of cycling."
     },
     "cities": [],
-    "period": "Dec 2024"
+    "period": "Oct 2026"
   },
   {
-    "slug": "netherlands",
-    "isoNumeric": "528",
+    "slug": "francia",
+    "isoNumeric": "250",
     "name": {
-      "it": "Paesi Bassi",
-      "fr": "Pays-Bas",
-      "en": "Netherlands"
+      "it": "Francia",
+      "fr": "France",
+      "en": "France"
     },
     "intro": {
-      "it": "Canaux, maisons étroites et routes à vélo à travers les polders.",
-      "fr": "Canaux, maisons étroites et itinéraires à vélo à travers les polders.",
-      "en": "Canals, narrow houses and cycling routes across the lowlands."
+      "it": "Caffè, boulevard e luce dorata sui tetti di zinco.",
+      "fr": "Cafés, boulevards et lumière dorée sur les toits en zinc.",
+      "en": "Cafés, boulevards and golden light on zinc rooftops."
     },
-    "cities": [],
-    "period": "Nov 2025"
-  },
-  {
-    "slug": "england",
-    "isoNumeric": "826",
-    "name": {
-      "it": "Inghilterra",
-      "fr": "Angleterre",
-      "en": "England"
-    },
-    "intro": {
-      "it": "Villages de pierre, villes culturelles et paysages verdoyants.",
-      "fr": "Villages de pierre, villes culturelles et paysages verdoyants.",
-      "en": "Stone villages, cultural cities and rolling green landscapes."
-    },
-    "cities": [],
-    "period": "2021–2022"
-  },
-  {
-    "slug": "slovenia",
-    "isoNumeric": "705",
-    "name": {
-      "it": "Slovenia",
-      "fr": "Slovénie",
-      "en": "Slovenia"
-    },
-    "intro": {
-      "it": "Lacs alpins, montagnes et petites villes pleines de charme.",
-      "fr": "Lacs alpins, montagnes et petites villes pleines de charme.",
-      "en": "Alpine lakes, mountains and charming little towns."
-    },
-    "cities": [],
-    "period": "April 2025"
-  },
-  {
-    "slug": "india",
-    "isoNumeric": "356",
-    "name": {
-      "it": "India",
-      "fr": "Inde",
-      "en": "India"
-    },
-    "intro": {
-      "it": "Couleurs, saveurs et paysages d'une incroyable diversité.",
-      "fr": "Couleurs, saveurs et paysages d'une incroyable diversité.",
-      "en": "Colours, flavours and landscapes of extraordinary diversity."
-    },
-    "cities": [],
-    "period": "Dec 2024"
+    "cities": [
+      {
+        "slug": "parigi",
+        "name": {
+          "it": "Parigi",
+          "fr": "Paris",
+          "en": "Paris"
+        },
+        "lat": 48.8566,
+        "lon": 2.3522,
+        "year": "2024",
+        "intro": {
+          "it": "Una città da disegnare lentamente, un caffè alla volta.",
+          "fr": "Une ville à dessiner lentement, un café à la fois.",
+          "en": "A city to draw slowly, one coffee at a time."
+        },
+        "places": [
+          {
+            "slug": "montmartre",
+            "name": {
+              "it": "Montmartre",
+              "fr": "Montmartre",
+              "en": "Montmartre"
+            },
+            "date": "03.09.2024",
+            "image": "",
+            "story": {
+              "it": "Una mattina presto, prima dei turisti: solo i pittori di Place du Tertre che aprivano i cavalletti e io con il mio taccuino.",
+              "fr": "Un matin très tôt, avant les touristes : seulement les peintres de la place du Tertre qui ouvraient leurs chevalets et moi avec mon carnet.",
+              "en": "Early one morning, before the tourists: only the painters of Place du Tertre opening their easels and me with my sketchbook."
+            },
+            "collection": "parigi"
+          }
+        ]
+      }
+    ]
   }
 ]
