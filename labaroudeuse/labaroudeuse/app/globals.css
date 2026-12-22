@@ -467,17 +467,21 @@ body {
 .ny-postcard-preview img { display: block; width: 100%; height: auto; max-height: 260px; object-fit: contain; filter: drop-shadow(0 5px 8px rgba(64, 55, 42, 0.12)); }
 
 
-/* Align the latest-trips panel to the map canvas and keep the intro vertically centred */
+/* Align the side panels to the actual map frame, excluding the instruction above it */
 @media (min-width: 821px) {
   .map-section {
-    align-items: center;
+    align-items: start;
   }
   .map-section > .map-intro {
     align-self: center;
-    transform: translateY(-1.5rem);
+    margin-top: 3rem;
+    transform: none;
   }
   .map-section > .latest {
     align-self: start;
-    margin-top: 2.3rem;
+    margin-top: 3rem;
+  }
+  .map-section > .latest h3 {
+    margin-top: 0;
   }
 }
