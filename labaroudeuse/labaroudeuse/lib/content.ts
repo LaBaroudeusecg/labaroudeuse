@@ -76,12 +76,9 @@ const countryAlpha2: Record<string, string> = {
   "826": "GB", "372": "IE",
 };
 
-/** Drapeau emoji du pays à partir de son code ISO numérique. */
-export function countryFlag(country: Pick<Country, "isoNumeric">): string {
-  const code = countryAlpha2[country.isoNumeric];
-  return code
-    ? String.fromCodePoint(...[...code].map((letter) => 127397 + letter.charCodeAt(0)))
-    : "";
+/** Code ISO alpha-2 du drapeau du pays, pour afficher une image indépendante des polices emoji. */
+export function countryFlagCode(country: Pick<Country, "isoNumeric">): string {
+  return countryAlpha2[country.isoNumeric] || "";
 }
 
 export const collections = collectionsData as Collection[];
