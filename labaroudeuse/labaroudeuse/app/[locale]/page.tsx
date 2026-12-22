@@ -4,7 +4,7 @@ import Sketch from "@/components/Sketch";
 import WorldMap from "@/components/WorldMap";
 import { ProductCard } from "@/components/Cards";
 import { AirplaneIcon, ArrowIcon, CompassIcon, HeartIcon, LeafIcon, ShopIcon, SproutIcon } from "@/components/Icons";
-import { allCities, collections, latestTripDate, placeOfCollection, productsOf } from "@/lib/content";
+import { countries, collections, placeOfCollection, productsOf } from "@/lib/content";
 import { readParams } from "@/lib/params";
 import { tr } from "@/lib/i18n";
 
@@ -12,7 +12,8 @@ const featureIcons = [LeafIcon, SproutIcon, HeartIcon, AirplaneIcon, ShopIcon];
 
 export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
   const { locale, t } = await readParams(params);
-  const latest = allCities().slice(0, 4);
+  const latestCountrySlugs = ["estonia", "norway", "finland", "denmark"];
+  const latest = latestCountrySlugs.map((slug) => countries.find((country) => country.slug === slug)).filter((country) => country !== undefined);
   const featured = collections.find((c) => c.featured) ?? collections[0];
   const { country, city, place } = placeOfCollection(featured);
 
@@ -56,22 +57,18 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <aside className="latest">
           <h3 className="hand"><CompassIcon size={22} /> {t.home.latest}</h3>
           <ul>
-            {latest.map(({ country, city }) => {
-              const col = collections.find((c) => c.city === city.slug);
-              return (
-                <li key={city.slug}>
-                  <Link href={`/${locale}/journeys/${country.slug}/${city.slug}`}>
-                    {city.postcardFrontImage ? <Image src={city.postcardFrontImage} alt={`${tr(city.name, locale)} postcard illustration`} width={251} height={354} className="thumb" unoptimized /> : <Sketch seed={col?.slug ?? city.slug} className="thumb" image={city.places[0]?.image} />}
-                    <span>
-                      <strong>{tr(city.name, locale)}, {tr(country.name, locale)}</strong>
-                      {latestTripDate(country, city) && <small>{latestTripDate(country, city)}</small>}
-                      {col && <small className="collection-label">{t.common.collection} {col.number}</small>}
-                    </span>
-                    <span aria-hidden>›</span>
-                  </Link>
-                </li>
-              );
-            })}
+            {latest.map((country) => (
+              <li key={country.slug}>
+                <Link href={`/${locale}/journeys/${country.slug}`}>
+                  <Sketch seed={country.slug} className="thumb" />
+                  <span>
+                    <strong>{tr(country.name, locale)}</strong>
+                    {country.period && <small>{country.period}</small>}
+                  </span>
+                  <span aria-hidden>›</span>
+                </Link>
+              </li>
+            ))}
           </ul>
         </aside>
       </section>
