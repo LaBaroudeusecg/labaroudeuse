@@ -461,3 +461,7 @@ body {
 @media (max-width: 620px) {
   .ny-postcard { grid-template-columns: 1fr; max-width: 340px; }
 }
+
+
+.ny-postcard-preview { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: 0.65rem; padding: 0.5rem; }
+.ny-postcard-preview img { display: block; width: 100%; height: auto; max-height: 260px; object-fit: contain; filter: drop-shadow(0 5px 8px rgba(64, 55, 42, 0.12)); }
