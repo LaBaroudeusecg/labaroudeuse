@@ -12,7 +12,7 @@ const featureIcons = [LeafIcon, SproutIcon, HeartIcon, AirplaneIcon, ShopIcon];
 
 export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
   const { locale, t } = await readParams(params);
-  const latest = allCities().slice(-4).reverse();
+  const latest = allCities().slice(0, 4);
   const featured = collections.find((c) => c.featured) ?? collections[0];
   const { country, city, place } = placeOfCollection(featured);
 
@@ -65,7 +65,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                     <span>
                       <strong>{tr(city.name, locale)}, {tr(country.name, locale)}</strong>
                       {latestTripDate(country, city) && <small>{latestTripDate(country, city)}</small>}
-                      {col && <small>{t.common.collection} {col.number}</small>}
+                      {col && <small className="collection-label">{t.common.collection} {col.number}</small>}
                     </span>
                     <span aria-hidden>›</span>
                   </Link>
