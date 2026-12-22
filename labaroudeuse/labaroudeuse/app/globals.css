@@ -498,3 +498,9 @@ body {
   object-fit: cover;
   box-sizing: border-box;
 }
+
+
+/* Keep date and collection metadata on separate lines in the latest trips list. */
+.latest li a span:nth-child(2) { min-width: 0; }
+.latest li a span:nth-child(2) small { display: block; line-height: 1.4; }
+.latest li a span:nth-child(2) .collection-label { margin-top: 0.12rem; font-size: 0.72rem; opacity: 0.82; }
