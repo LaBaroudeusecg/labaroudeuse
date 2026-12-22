@@ -134,7 +134,7 @@ export default function WorldMap({ locale }: { locale: Locale }) {
         {countryList.map((country) => (
           <Link key={country.slug} href={`/${locale}/journeys/${country.slug}`}>
             <span className="country-index-pin" aria-hidden="true">📍</span>
-            {tr(country.name, locale)}
+            <img src={`https://flagcdn.com/w40/${countryFlagCode(country).toLowerCase()}.png`} alt="" width="24" height="18" className="country-flag" /> {tr(country.name, locale)}
             <span className="country-index-arrow" aria-hidden="true">↗</span>
           </Link>
         ))}
