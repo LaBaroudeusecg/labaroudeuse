@@ -476,7 +476,7 @@ body {
   .map-section > .map-intro {
     align-self: center;
     margin-top: 0;
-    transform: translateY(-4rem);
+    transform: translateY(-7rem);
   }
   .map-section > .latest {
     align-self: start;
