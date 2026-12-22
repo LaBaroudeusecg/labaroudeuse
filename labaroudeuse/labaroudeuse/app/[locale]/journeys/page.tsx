@@ -26,6 +26,7 @@ export default async function Journeys({ params }: { params: Promise<{ locale: s
           <Link key={c.slug} href={`/${locale}/journeys/${c.slug}`} className="collection-card">
             <div className="polaroid"><Sketch seed={c.slug} label={tr(c.name, locale)} image={c.cities[0]?.places[0]?.image} /></div>
             <h3>{tr(c.name, locale)}</h3>
+            {c.period && <p className="small muted">{c.period}</p>}
             <p>{tr(c.intro, locale)}</p>
             <span className="small muted">{c.cities.map((city) => tr(city.name, locale)).join(" · ")}</span>
           </Link>
