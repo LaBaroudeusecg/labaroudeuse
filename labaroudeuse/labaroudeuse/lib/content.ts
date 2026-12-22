@@ -80,9 +80,41 @@ export const getCollection = (slug: string) => collections.find((c) => c.slug ==
 export const getProduct = (slug: string) => products.find((p) => p.slug === slug);
 export const productsOf = (collection: string) => products.filter((p) => p.collection === collection);
 
-/** Tutte le città con il loro Paese, dalla più recente (ordine del file, ultime in fondo). */
+/** Converte una data di viaggio o una période de pays en valeur chronologique. */
+function dateScore(value: string): number {
+  const exact = value.match(/^(\\d{1,2})\\.(\\d{1,2})\\.(\\d{4})$/);
+  if (exact) return Date.UTC(Number(exact[3]), Number(exact[2]) - 1, Number(exact[1]));
+
+  const monthYear = value.match(/^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\\s+(\\d{4})$/i);
+  if (monthYear) {
+    const months = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+    return Date.UTC(Number(monthYear[2]), months.indexOf(monthYear[1].slice(0, 3).toLowerCase()), 1);
+  }
+
+  const range = value.match(/^(\\d{4})[–-](\\d{4})$/);
+  if (range) return Date.UTC(Number(range[2]), 11, 31);
+
+  const year = value.match(/^(\\d{4})$/);
+  if (year) return Date.UTC(Number(year[1]), 11, 31);
+
+  return Number.NEGATIVE_INFINITY;
+}
+
+/** Date à afficher : dernière visite détaillée, sinon période du pays. */
+export function latestTripDate(country: Country, city: City): string {
+  const datedPlaces = city.places.filter((place) => place.date && dateScore(place.date) !== Number.NEGATIVE_INFINITY);
+  if (datedPlaces.length) {
+    return datedPlaces.reduce((latest, place) =>
+      dateScore(place.date) > dateScore(latest) ? place.date : latest, datedPlaces[0].date);
+  }
+  return country.period || city.year || "";
+}
+
+/** Toutes les villes, triées de la plus ancienne à la plus récente pour la liste de la page d'accueil. */
 export function allCities() {
-  return countries.flatMap((country) => country.cities.map((city) => ({ country, city })));
+  return countries
+    .flatMap((country) => country.cities.map((city) => ({ country, city })))
+    .sort((a, b) => dateScore(latestTripDate(a.country, a.city)) - dateScore(latestTripDate(b.country, b.city)));
 }
 
 /** Il primo luogo (disegno) di una collezione, per collegare collezione e viaggio. */
