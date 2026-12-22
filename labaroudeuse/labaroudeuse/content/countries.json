@@ -335,7 +335,27 @@
       "fr": "Grandes villes, paysages immenses et mille façons de voyager.",
       "en": "Big cities, vast landscapes and a thousand ways to travel."
     },
-    "cities": []
+    "cities": [
+      {
+        "slug": "new-york-city",
+        "name": {
+          "it": "New York City",
+          "fr": "New York City",
+          "en": "New York City"
+        },
+        "lat": 40.7128,
+        "lon": -74.006,
+        "year": "",
+        "intro": {
+          "it": "Grattacieli, strade animate e scorci urbani da raccogliere nel mio taccuino.",
+          "fr": "Gratte-ciel, rues animées et scènes urbaines à collectionner dans mon carnet.",
+          "en": "Skyscrapers, lively streets and city scenes to collect in my travel sketchbook."
+        },
+        "places": [],
+        "postcardFrontImage": "/postcards/new-york-city-front.svg",
+        "postcardBackImage": "/postcards/new-york-city-back.svg"
+      }
+    ]
   },
   {
     "slug": "latvia",
