@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import Sketch from "@/components/Sketch";
 import Breadcrumb from "@/components/Breadcrumb";
@@ -34,7 +35,7 @@ export default async function CountryPage({ params }: { params: Params }) {
       <div className="grid-cards">
         {country.cities.map((city) => (
           <Link key={city.slug} href={`/${locale}/journeys/${country.slug}/${city.slug}`} className="collection-card">
-            <div className="polaroid"><Sketch seed={city.slug} label={tr(city.name, locale)} sublabel={city.year} image={city.postcardFrontImage ?? city.places[0]?.image} /></div>
+            {city.postcardFrontImage && city.postcardBackImage ? (<div className="ny-postcard-preview"><Image src={city.postcardFrontImage} alt="New York City postcard front" width={251} height={354} /><Image src={city.postcardBackImage} alt="New York City postcard back" width={247} height={335} /></div>) : (<div className="polaroid"><Sketch seed={city.slug} label={tr(city.name, locale)} sublabel={city.year} image={city.places[0]?.image} /></div>)}
             <h3>{tr(city.name, locale)}</h3>
             <p>{tr(city.intro, locale)}</p>
           </Link>
