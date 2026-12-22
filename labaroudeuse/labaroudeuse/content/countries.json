@@ -22,7 +22,7 @@
         },
         "lat": 59.437,
         "lon": 24.7536,
-        "year": "2024",
+        "year": "2025–2027",
         "intro": {
           "it": "Strade di ciottoli, tetti colorati, torri medievali e una brezza di mare.",
           "fr": "Ruelles pavées, toits colorés, tours médiévales et une brise marine.",
@@ -47,7 +47,8 @@
           }
         ]
       }
-    ]
+    ],
+    "period": "2025–2027"
   },
   {
     "slug": "francia",
@@ -147,7 +148,8 @@
           }
         ]
       }
-    ]
+    ],
+    "period": "2022–2024"
   },
   {
     "slug": "repubblica-ceca",
@@ -172,7 +174,7 @@
         },
         "lat": 50.0755,
         "lon": 14.4378,
-        "year": "2025",
+        "year": "Jan 2025",
         "intro": {
           "it": "Una città che sembra uscita da una fiaba, soprattutto all'alba.",
           "fr": "Une ville qui semble sortie d'un conte, surtout à l'aube.",
@@ -197,7 +199,8 @@
           }
         ]
       }
-    ]
+    ],
+    "period": "Jan 2025"
   },
   {
     "slug": "ungheria",
@@ -222,7 +225,7 @@
         },
         "lat": 47.4979,
         "lon": 19.0402,
-        "year": "2025",
+        "year": "2024–2025",
         "intro": {
           "it": "Una città di contrasti, dove il Danubio unisce Buda e Pest.",
           "fr": "Une ville de contrastes, où le Danube relie Buda et Pest.",
@@ -230,7 +233,8 @@
         },
         "places": []
       }
-    ]
+    ],
+    "period": "2024–2025"
   },
   {
     "slug": "romania",
@@ -245,7 +249,8 @@
       "fr": "Châteaux, montagnes et paysages légendaires au cœur de la Transylvanie.",
       "en": "Castles, mountains and legendary landscapes in the heart of Transylvania."
     },
-    "cities": []
+    "cities": [],
+    "period": "Oct 2024"
   },
   {
     "slug": "germany",
@@ -260,7 +265,8 @@
       "fr": "Villes animées, forêts et traditions au fil de régions variées.",
       "en": "Lively cities, forests and traditions across diverse regions."
     },
-    "cities": []
+    "cities": [],
+    "period": "2024–2025"
   },
   {
     "slug": "slovakia",
@@ -275,7 +281,8 @@
       "fr": "Montagnes, villages historiques et châteaux au cœur des Carpates.",
       "en": "Mountains, historic towns and castles in the heart of the Carpathians."
     },
-    "cities": []
+    "cities": [],
+    "period": "2024–2025"
   },
   {
     "slug": "norway",
@@ -290,7 +297,8 @@
       "fr": "Fjords profonds, montagnes majestueuses et lumière nordique.",
       "en": "Deep fjords, majestic mountains and Nordic light."
     },
-    "cities": []
+    "cities": [],
+    "period": "2025–2027"
   },
   {
     "slug": "finland",
@@ -305,7 +313,8 @@
       "fr": "Lacs, forêts silencieuses et horizons du Grand Nord.",
       "en": "Lakes, quiet forests and horizons of the Far North."
     },
-    "cities": []
+    "cities": [],
+    "period": "2025–2027"
   },
   {
     "slug": "sweden",
@@ -320,7 +329,8 @@
       "fr": "Forêts, îles et villes au rythme paisible.",
       "en": "Forests, islands and cities with a gentle rhythm."
     },
-    "cities": []
+    "cities": [],
+    "period": "2025–2027"
   },
   {
     "slug": "usa",
@@ -370,7 +380,8 @@
       "fr": "Plages baltes, forêts de pins et villes Art nouveau.",
       "en": "Baltic beaches, pine forests and Art Nouveau streets."
     },
-    "cities": []
+    "cities": [],
+    "period": "2025–2027"
   },
   {
     "slug": "austria",
@@ -385,7 +396,8 @@
       "fr": "Alpes, lacs et villes élégantes entre montagnes et musique.",
       "en": "Alps, lakes and elegant cities among mountains and music."
     },
-    "cities": []
+    "cities": [],
+    "period": "2024–2025"
   },
   {
     "slug": "denmark",
@@ -400,7 +412,8 @@
       "fr": "Ports colorés, design nordique et culture du vélo.",
       "en": "Colourful harbours, Nordic design and a love of cycling."
     },
-    "cities": []
+    "cities": [],
+    "period": "Oct 2026"
   },
   {
     "slug": "lithuania",
@@ -415,7 +428,8 @@
       "fr": "Vieilles villes, forêts et paysages paisibles de la Baltique.",
       "en": "Old towns, forests and peaceful Baltic landscapes."
     },
-    "cities": []
+    "cities": [],
+    "period": "April 2026"
   },
   {
     "slug": "poland",
@@ -430,7 +444,8 @@
       "fr": "Places historiques, villes créatives et grands espaces naturels.",
       "en": "Historic squares, creative cities and wide open natural spaces."
     },
-    "cities": []
+    "cities": [],
+    "period": "Dec 2024"
   },
   {
     "slug": "netherlands",
@@ -445,7 +460,8 @@
       "fr": "Canaux, maisons étroites et itinéraires à vélo à travers les polders.",
       "en": "Canals, narrow houses and cycling routes across the lowlands."
     },
-    "cities": []
+    "cities": [],
+    "period": "Nov 2025"
   },
   {
     "slug": "england",
@@ -460,7 +476,8 @@
       "fr": "Villages de pierre, villes culturelles et paysages verdoyants.",
       "en": "Stone villages, cultural cities and rolling green landscapes."
     },
-    "cities": []
+    "cities": [],
+    "period": "2021–2022"
   },
   {
     "slug": "slovenia",
