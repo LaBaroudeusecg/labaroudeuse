@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import WorldMap from "@/components/WorldMap";
 import Sketch from "@/components/Sketch";
-import { countries, countryFlag } from "@/lib/content";
+import { countries, countryFlagCode } from "@/lib/content";
 import { readParams } from "@/lib/params";
 import { tr, isLocale } from "@/lib/i18n";
 import { getDictionary } from "@/lib/dictionary";
@@ -25,7 +25,7 @@ export default async function Journeys({ params }: { params: Promise<{ locale: s
         {countries.map((c) => (
           <Link key={c.slug} href={`/${locale}/journeys/${c.slug}`} className="collection-card">
             <div className="polaroid"><Sketch seed={c.slug} label={tr(c.name, locale)} image={c.cities[0]?.places[0]?.image} /></div>
-            <h3><span aria-hidden="true">{countryFlag(c)} </span>{tr(c.name, locale)}</h3>
+            <h3><img src={`https://flagcdn.com/w40/${countryFlagCode(c).toLowerCase()}.png`} alt="" width="24" height="18" className="country-flag" /> {tr(c.name, locale)}</h3>
             {c.period && <p className="small muted">{c.period}</p>}
             <p>{tr(c.intro, locale)}</p>
             <span className="small muted">{c.cities.map((city) => tr(city.name, locale)).join(" · ")}</span>
