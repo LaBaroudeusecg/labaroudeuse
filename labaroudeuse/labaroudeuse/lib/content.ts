@@ -82,19 +82,19 @@ export const productsOf = (collection: string) => products.filter((p) => p.colle
 
 /** Converte una data di viaggio o una période de pays en valeur chronologique. */
 function dateScore(value: string): number {
-  const exact = value.match(/^(\\d{1,2})\\.(\\d{1,2})\\.(\\d{4})$/);
+  const exact = value.match(/^(\d{1,2})\.(\d{1,2})\.(\d{4})$/);
   if (exact) return Date.UTC(Number(exact[3]), Number(exact[2]) - 1, Number(exact[1]));
 
-  const monthYear = value.match(/^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\\s+(\\d{4})$/i);
+  const monthYear = value.match(/^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+(\d{4})$/i);
   if (monthYear) {
     const months = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
     return Date.UTC(Number(monthYear[2]), months.indexOf(monthYear[1].slice(0, 3).toLowerCase()), 1);
   }
 
-  const range = value.match(/^(\\d{4})[–-](\\d{4})$/);
+  const range = value.match(/^(\d{4})[–-](\d{4})$/);
   if (range) return Date.UTC(Number(range[2]), 11, 31);
 
-  const year = value.match(/^(\\d{4})$/);
+  const year = value.match(/^(\d{4})$/);
   if (year) return Date.UTC(Number(year[1]), 11, 31);
 
   return Number.NEGATIVE_INFINITY;
@@ -114,7 +114,7 @@ export function latestTripDate(country: Country, city: City): string {
 export function allCities() {
   return countries
     .flatMap((country) => country.cities.map((city) => ({ country, city })))
-    .sort((a, b) => dateScore(latestTripDate(a.country, a.city)) - dateScore(latestTripDate(b.country, b.city)));
+    .sort((a, b) => dateScore(latestTripDate(b.country, b.city)) - dateScore(latestTripDate(a.country, a.city)));
 }
 
 /** Il primo luogo (disegno) di una collezione, per collegare collezione e viaggio. */
