@@ -333,3 +333,41 @@ p { margin: 0 0 1em; }
 .map-zoom-controls { z-index: 3; }
 .map-drag-hint { position: relative; z-index: 2; }
 
+/* laBaroudeuse signature palette: Nordic Botanical + Mediterranean Vintage */
+:root {
+  --baroudeuse-paper: #F5F0E6;
+  --baroudeuse-forest: #405747;
+  --baroudeuse-terre: #C77B60;
+  --baroudeuse-sage: #A8B5A0;
+}
+.map-explorer {
+  background:
+    radial-gradient(ellipse at 18% 24%, rgba(168, 181, 160, 0.25), transparent 35%),
+    radial-gradient(ellipse at 76% 68%, rgba(199, 123, 96, 0.10), transparent 38%),
+    radial-gradient(ellipse at 52% 42%, rgba(245, 240, 230, 0.8), transparent 58%),
+    var(--baroudeuse-paper);
+  border-color: rgba(64, 87, 71, 0.22);
+}
+.wm-country {
+  fill: #DCE2D6;
+  stroke: var(--baroudeuse-paper);
+  stroke-width: 1.15;
+}
+.wm-visited {
+  fill: var(--baroudeuse-forest);
+  stroke: var(--baroudeuse-terre);
+  stroke-width: 1.5;
+}
+.wm-visited:hover {
+  fill: var(--baroudeuse-sage);
+  stroke: var(--baroudeuse-forest);
+}
+.map-instruction { color: var(--baroudeuse-forest); }
+.map-drag-hint { color: var(--baroudeuse-forest); }
+.country-index a { color: var(--baroudeuse-forest); }
+.country-index-arrow { color: var(--baroudeuse-terre); }
+.country-index a:hover, .country-index a:focus-visible {
+  color: var(--baroudeuse-terre);
+  border-color: var(--baroudeuse-terre);
+}
+
