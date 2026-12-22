@@ -371,3 +371,69 @@ p { margin: 0 0 1em; }
   border-color: var(--baroudeuse-terre);
 }
 
+
+
+/* Full-site laBaroudeuse.cg palette: warm paper, forest, terracotta and sage */
+:root {
+  --cream: #F5F0E6;
+  --paper: #F5F0E6;
+  --ink: #405747;
+  --ink-soft: #68786B;
+  --blue: #A8B5A0;
+  --sage: #A8B5A0;
+  --terracotta: #C77B60;
+  --ochre: #C77B60;
+  --line: rgba(64, 87, 71, 0.20);
+}
+body {
+  color: var(--ink);
+  background-color: var(--cream);
+  background-image:
+    radial-gradient(rgba(64, 87, 71, 0.035) 0.7px, transparent 0.7px),
+    linear-gradient(rgba(255,255,255,0.12), rgba(255,255,255,0.12));
+}
+.header { background: rgba(245, 240, 230, 0.96); }
+.nav-desktop a:hover { border-color: var(--terracotta); color: var(--terracotta); }
+.lang a.active { background: var(--forest, #405747); color: var(--paper); }
+.btn { border-color: var(--ink); }
+.btn-light { background: var(--paper); border-color: var(--paper); color: var(--ink); }
+.btn-light:hover { background: var(--sage); border-color: var(--sage); color: var(--ink); }
+.btn-outline:hover, .btn-dark { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.btn-dark:hover { background: var(--terracotta); border-color: var(--terracotta); color: var(--paper); }
+.hero {
+  background: linear-gradient(118deg, #405747 0%, #526B58 58%, #34483A 100%);
+  color: var(--paper);
+}
+.hero-book {
+  background:
+    radial-gradient(circle at 70% 40%, rgba(168,181,160,0.45), transparent 38%),
+    linear-gradient(135deg, #526B58, #34483A);
+}
+.hero-book .book { border-left-color: var(--sage); }
+.story-intro, .featured, .page { color: var(--ink); }
+.story-intro-copy p, .product-price, .collection-card p { color: var(--ink-soft); }
+.paper, .nav-mobile nav, .chips a, .steps li { background-color: var(--paper); }
+.notice { background: rgba(168, 181, 160, 0.35); color: var(--forest, #405747); }
+.polaroid, .story-intro-art .polaroid { background: #FBF8F1; }
+.book { background: #FBF8F1; border-left-color: #D8DED3; }
+.sketch { background: #E8EDE5; }
+.pv { background: #E2E8DF; }
+.pv-print .pv-item { background: #FBF8F1; outline-color: #E8EDE5; }
+.pv-tote { background: #DDE5DA; }
+.pv-tote .pv-item { background: #F5F0E6; }
+.pv-tote .pv-item::before { border-color: #A8B5A0; }
+.tag { background: var(--sage); color: var(--ink); }
+.features { background: rgba(168, 181, 160, 0.12); }
+.feature svg { color: var(--forest, #405747); }
+.quote-band {
+  background: linear-gradient(115deg, #405747 0%, #607763 58%, #A8B5A0 100%);
+  color: var(--paper);
+}
+.footer-inner { color: var(--ink); }
+.footer-inner a:hover, .breadcrumb a:hover, .chips a:hover { color: var(--terracotta); }
+.notice, .chips a { border-color: rgba(64, 87, 71, 0.18); }
+.steps li { border-top-color: var(--sage); }
+.steps li:nth-child(2), .steps li:nth-child(3), .steps li:nth-child(4) { border-color: var(--terracotta); }
+.form input, .form textarea { background: #FBF8F1; border-color: var(--line); color: var(--ink); }
+.form input:focus, .form textarea:focus { outline-color: var(--sage); }
+.map-explorer { background-color: var(--paper); }
