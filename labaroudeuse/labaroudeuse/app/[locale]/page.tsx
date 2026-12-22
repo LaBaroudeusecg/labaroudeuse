@@ -4,7 +4,7 @@ import Sketch from "@/components/Sketch";
 import WorldMap from "@/components/WorldMap";
 import { ProductCard } from "@/components/Cards";
 import { AirplaneIcon, ArrowIcon, CompassIcon, HeartIcon, LeafIcon, ShopIcon, SproutIcon } from "@/components/Icons";
-import { countries, collections, placeOfCollection, productsOf, countryFlag } from "@/lib/content";
+import { countries, collections, placeOfCollection, productsOf, countryFlagCode } from "@/lib/content";
 import { readParams } from "@/lib/params";
 import { tr } from "@/lib/i18n";
 
@@ -62,7 +62,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 <Link href={`/${locale}/journeys/${country.slug}`}>
                   <Sketch seed={country.slug} className="thumb" />
                   <span>
-                    <strong><span aria-hidden="true">{countryFlag(country)} </span>{tr(country.name, locale)}</strong>
+                    <strong><img src={`https://flagcdn.com/w40/${countryFlagCode(country).toLowerCase()}.png`} alt="" width="24" height="18" className="country-flag" /> {tr(country.name, locale)}</strong>
                     {country.period && <small>{country.period}</small>}
                   </span>
                   <span aria-hidden>›</span>
