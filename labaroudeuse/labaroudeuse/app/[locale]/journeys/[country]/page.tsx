@@ -26,7 +26,7 @@ export default async function CountryPage({ params }: { params: Params }) {
   if (!country) notFound();
   return (
     <div className="page">
-      <Breadcrumb items={[{ href: `/${locale}/journeys`, label: t.journeys.title }, { label: `${countryFlagCode(country)} ${tr(country.name, locale)}` }]} />
+      <Breadcrumb items={[{ href: `/${locale}/journeys`, label: t.journeys.title }, { label: tr(country.name, locale) }]} />
       <header className="page-head">
         <h1><img src={`https://flagcdn.com/w40/${countryFlagCode(country).toLowerCase()}.png`} alt="" width="24" height="18" className="country-flag" /> {tr(country.name, locale)}</h1>
         {country.period && <p className="small muted">{country.period}</p>}
