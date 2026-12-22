@@ -472,10 +472,11 @@ body {
   .map-section {
     align-items: start;
   }
+  /* Center the left introduction against the map frame itself, not the legend below it. */
   .map-section > .map-intro {
     align-self: center;
-    margin-top: 3rem;
-    transform: none;
+    margin-top: 0;
+    transform: translateY(-4rem);
   }
   .map-section > .latest {
     align-self: start;
