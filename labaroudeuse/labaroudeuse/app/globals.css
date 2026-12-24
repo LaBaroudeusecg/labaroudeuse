@@ -109,6 +109,8 @@ p { margin: 0 0 1em; }
 .story-intro-copy .btn { margin-top: 0.4rem; }
 
 /* Home: mappa */
+/* The homepage map stays clean; the full country legend is reserved for My Wanderings. */
+.map-section .country-index { display: none !important; }
 .map-section { display: grid; grid-template-columns: minmax(125px, 0.72fr) minmax(0, 2.45fr) minmax(135px, 0.82fr); grid-template-areas: "intro map latest"; gap: clamp(0.65rem, 1.5vw, 1.25rem); padding: 1.7rem clamp(0.8rem, 2.5vw, 2rem); align-items: center; }
 .map-intro { grid-area: intro; min-width: 0; }
 .map-intro p { font-size: 0.9rem; }
