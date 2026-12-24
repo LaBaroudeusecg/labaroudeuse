@@ -91,7 +91,15 @@
   },
   "journeys": {
     "title": "My Wanderings",
-    "intro": "The world, a country, a city, a place, a drawing and its story. The map grows with every trip."
+    "intro": "The world, a country, a city, a place, a drawing and its story. The map grows with every trip.",
+    "story": [
+      "I'm the traveller and illustrator behind laBaroudeuse.cg.",
+      "La Baroudeuse was my grandma's little nickname for me. As a child, every little outing was an adventure, and I would always take my little backpack along, ready to collect treasures on the way.",
+      "At 18, my curiosity took me further afield. I started living, studying and working abroad, immersing myself in different cultures and ways of life. From discovering places as a traveller to experiencing them as a temporary local, each destination became a little part of my story.",
+      "Today, that curious little girl is still very much part of me. I collect memories through travels, drawings, photographs, postcards and little treasures found along the way, bringing them together in my travel journals.",
+      "Through laBaroudeuse.cg, I hope to share a little of that world with you, take you along on my adventures through my scribbles and stories, and inspire you to collect and share your own memories too.",
+      "Because some journeys deserve to last a little longer."
+    ]
   },
   "collections": {
     "title": "My collections",
