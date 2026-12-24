@@ -17,8 +17,8 @@ const MAX_ZOOM = 5;
 
 const instructions: Record<Locale, string> = {
   it: "Scegli un Paese sulla mappa o clicca sulla sua puntina qui sotto e viaggia con me!",
-  fr: "Choisissez un pays sur la carte ou cliquez sur sa punaise ci-dessous et voyagez avec moi !",
-  en: "Choose a country on the map or click its pin in the list below and travel with me!",
+  fr: "Cliquez sur un pays pour découvrir mes voyages et voyager avec moi !",
+  en: "Click a country to explore my travels and travel with me!",
 };
 
 const controls: Record<Locale, { zoomIn: string; zoomOut: string; reset: string; hint: string }> = {
@@ -27,7 +27,7 @@ const controls: Record<Locale, { zoomIn: string; zoomOut: string; reset: string;
   en: { zoomIn: "Zoom in", zoomOut: "Zoom out", reset: "Reset map", hint: "Drag the map to explore" },
 };
 
-export default function WorldMap({ locale }: { locale: Locale }) {
+export default function WorldMap({ locale, showCountryIndex = true }: { locale: Locale; showCountryIndex?: boolean }) {
   const [zoom, setZoom] = useState(1);
   const [pan, setPan] = useState({ x: 0, y: 0 });
   const drag = useRef<{ x: number; y: number; panX: number; panY: number; moved: boolean } | null>(null);
@@ -130,15 +130,17 @@ export default function WorldMap({ locale }: { locale: Locale }) {
         </svg>
         <p className="map-drag-hint">{labels.hint}</p>
       </div>
-      <nav className="country-index" aria-label="Visited countries">
-        {countryList.map((country) => (
-          <Link key={country.slug} href={`/${locale}/journeys/${country.slug}`}>
-            <span className="country-index-pin" aria-hidden="true">📍</span>
-            <img src={`https://flagcdn.com/w40/${countryFlagCode(country).toLowerCase()}.png`} alt="" width="24" height="18" className="country-flag" /> {tr(country.name, locale)}
-            <span className="country-index-arrow" aria-hidden="true">↗</span>
-          </Link>
-        ))}
-      </nav>
+{showCountryIndex && (
+        <nav className="country-index" aria-label="Visited countries">
+          {countryList.map((country) => (
+            <Link key={country.slug} href={`/${locale}/journeys/${country.slug}`}>
+              <span className="country-index-pin" aria-hidden="true">📍</span>
+              <img src={`https://flagcdn.com/w40/${countryFlagCode(country).toLowerCase()}.png`} alt="" width="24" height="18" className="country-flag" /> {tr(country.name, locale)}
+              <span className="country-index-arrow" aria-hidden="true">↗</span>
+            </Link>
+          ))}
+        </nav>
+      )}
     </div>
   );
 }
