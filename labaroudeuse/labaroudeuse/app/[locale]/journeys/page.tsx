@@ -19,6 +19,7 @@ export default async function Journeys({ params }: { params: Promise<{ locale: s
       <header className="page-head">
         <h1>{t.journeys.title}</h1>
         <p className="lead">{t.journeys.intro}</p>
+        {t.journeys.story?.map((paragraph, i) => <p key={i}>{paragraph}</p>)}
       </header>
       <div className="paper map-full"><WorldMap locale={locale} /></div>
       <div className="grid-cards">
