@@ -91,7 +91,15 @@
   },
   "journeys": {
     "title": "Le mie avventure",
-    "intro": "Il mondo, un Paese, una città, un luogo, un disegno e la sua storia. La mappa cresce a ogni viaggio."
+    "intro": "Il mondo, un Paese, una città, un luogo, un disegno e la sua storia. La mappa cresce a ogni viaggio.",
+    "story": [
+      "Sono la viaggiatrice e illustratrice dietro laBaroudeuse.cg.",
+      "« La Baroudeuse » era il piccolo soprannome che mi aveva dato mia nonna. Da bambina, ogni piccola uscita era un'avventura e portavo sempre con me il mio zainetto, pronta a raccogliere piccoli tesori lungo il cammino.",
+      "A 18 anni, la mia curiosità mi ha spinta ad andare più lontano. Ho iniziato a vivere, studiare e lavorare all'estero, immergendomi in culture e modi di vivere diversi. Dalla scoperta dei luoghi come viaggiatrice all'esperienza della quotidianità come abitante temporanea, ogni destinazione è diventata un piccolo pezzo della mia storia.",
+      "Oggi, quella bambina curiosa fa ancora parte di me. Raccolgo ricordi attraverso i viaggi, i disegni, le fotografie, le cartoline e i piccoli tesori trovati lungo la strada, riunendoli nei miei diari di viaggio.",
+      "Attraverso laBaroudeuse.cg, spero di condividere un pezzetto di questo mondo con te, portarti con me nelle mie avventure attraverso scarabocchi e racconti, e ispirarti a raccogliere e condividere i tuoi ricordi.",
+      "Perché alcuni viaggi meritano di durare un po' più a lungo."
+    ]
   },
   "collections": {
     "title": "Le mie collezioni",
