@@ -31,6 +31,12 @@ export default async function About({ params }: { params: Promise<{ locale: stri
           <h2 className="hand big">{t.sketchbook.processTitle}</h2>
           <p className="lead">{t.sketchbook.intro}</p>
         </header>
+        <section className="journal-story" aria-labelledby="journal-story-title">
+          <h2 className="hand big" id="journal-story-title">{t.sketchbook.storyTitle}</h2>
+          <div className="story">
+            {t.sketchbook.story.map((paragraph, i) => <p key={i}>{paragraph}</p>)}
+          </div>
+        </section>
         <ol className="steps">
           {t.sketchbook.steps.map((s, i) => (
             <li key={i}><span className="hand step-n">{i + 1}</span><strong>{s.title}</strong><p>{s.text}</p></li>
