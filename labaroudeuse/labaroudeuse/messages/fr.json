@@ -87,7 +87,16 @@
         "text": "Une petite sélection devient cartes, affiches et objets."
       }
     ],
-    "pagesTitle": "Pages du carnet"
+    "pagesTitle": "Pages du carnet",
+    "storyTitle": "L’histoire de mes carnets de voyage",
+    "story": [
+      "Tout a commencé lorsque j’étais étudiante, avec un agenda qui me servait à noter mes projets, les choses à faire et les événements à venir. Puis, peu à peu, j’ai commencé à remplir ses pages de petits croquis de mon quotidien : les endroits où j’allais, les activités que je faisais, les instants dont je voulais me souvenir, quelques citations et des bribes de conversations. J’aimais dessiner toutes ces petites choses qui composaient mes journées.",
+      "Année après année, j’ai rempli mes agendas, généralement en suivant le calendrier. Plus tard, je suis passée aux carnets à pages blanches, dans lesquels mes notes étaient moins organisées autour des dates et davantage autour des semaines, de journées particulières, de petits instants, d’aventures et de souvenirs.",
+      "Avec une vie de plus en plus remplie, le travail, les nouveaux pays et des rythmes différents, ma façon de tenir un journal a dû évoluer elle aussi. Certaines années étaient riches en dessins et en récits ; d’autres comptaient des pages blanches et des mois inachevés. Ces heures passées à collectionner les souvenirs et à laisser libre cours à ma créativité me manquaient, et j’avais envie de retrouver ce plaisir. J’ai commencé à mêler photographies et images imprimées à mes croquis, une petite astuce pour gagner du temps tout en conservant les visages, les lieux et les rencontres qui rendaient chaque chapitre unique.",
+      "Avec le temps, j’ai compris à quel point ces petites collections de papier comptaient pour moi. Bien plus qu’un album photo, elles sont devenues une façon de raconter mon histoire et de garder près de moi les émotions, les détails, les anecdotes amusantes, les récits inattendus et les personnes qui se cachent derrière chaque image.",
+      "Aujourd’hui, je cherche encore mon propre rythme pour tenir mes carnets, avec souvent plusieurs mois de retard, quelque part entre mon perfectionnisme, mes journées bien remplies et mon envie de tout documenter. Mais après tout, cela fait peut-être aussi partie du voyage.",
+      "Avec laBaroudeuse.cg, j’espère m’encourager à continuer de collectionner ces petits trésors de papier, à ralentir et à faire une place à la créativité dans un monde qui semble parfois accorder plus d’importance à l’efficacité qu’à tout le reste."
+    ]
   },
   "journeys": {
     "title": "Mes vadrouilles",
