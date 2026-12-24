@@ -23,7 +23,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <div className="hero-text">
           <h1 className="hand">{t.home.heroTitle}</h1>
           <p>{t.home.heroText}</p>
-          <Link href={`/${locale}/about`} className="btn btn-light">{t.home.heroCta} <ArrowIcon /></Link>
+          <Link href={`/${locale}/shop`} className="btn btn-light">{t.home.heroCta} <ArrowIcon /></Link>
         </div>
         <div className="hero-book">
           <div className="book">
