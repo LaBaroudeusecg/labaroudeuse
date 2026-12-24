@@ -91,7 +91,15 @@
   },
   "journeys": {
     "title": "Mes vadrouilles",
-    "intro": "Le monde, un pays, une ville, un lieu, un dessin et son histoire. La carte grandit à chaque voyage."
+    "intro": "Le monde, un pays, une ville, un lieu, un dessin et son histoire. La carte grandit à chaque voyage.",
+    "story": [
+      "Je suis la voyageuse et illustratrice derrière laBaroudeuse.cg.",
+      "« La Baroudeuse », c'était le petit surnom que me donnait ma grand-mère. Enfant, chaque petite sortie était une aventure, et je partais toujours avec mon petit sac à dos, prête à ramasser des trésors en chemin.",
+      "À 18 ans, ma curiosité m'a poussée à aller plus loin. J'ai commencé à vivre, étudier et travailler à l'étranger, en m'imprégnant de différentes cultures et façons de vivre. De la découverte d'un lieu en tant que voyageuse à l'expérience du quotidien comme une habitante de passage, chaque destination est devenue un petit morceau de mon histoire.",
+      "Aujourd'hui, cette petite fille curieuse fait toujours partie de moi. Je collectionne les souvenirs au fil de mes voyages, de mes dessins, de mes photographies, de mes cartes postales et de tous ces petits trésors trouvés en route, que je rassemble dans mes carnets de voyage.",
+      "À travers laBaroudeuse.cg, j'espère partager un petit bout de cet univers avec vous, vous emmener dans mes aventures à travers mes gribouillis et mes histoires, et vous donner envie de collectionner et de partager vos propres souvenirs.",
+      "Parce que certains voyages méritent de durer un peu plus longtemps."
+    ]
   },
   "collections": {
     "title": "Mes collections",
