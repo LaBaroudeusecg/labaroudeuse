@@ -28,7 +28,7 @@ body {
 }
 a { color: inherit; }
 img { max-width: 100%; }
-h1, h2, h3 { font-family: var(--font-serif), Georgia, serif; font-weight: 600; line-height: 1.15; margin: 0 0 0.5em; }
+h1, h2, h3 { font-family: var(--font-hand), cursive; font-weight: 600; line-height: 1.15; margin: 0 0 0.5em; }
 h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); }
 h2 { font-size: clamp(1.6rem, 3.5vw, 2.4rem); }
 h3 { font-size: 1.35rem; }
@@ -43,7 +43,7 @@ p { margin: 0 0 1em; }
 .paper { background: var(--paper); }
 
 /* Bottoni */
-.btn { display: inline-flex; align-items: center; gap: 0.6rem; padding: 0.75rem 1.3rem; text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.78rem; font-weight: 600; text-decoration: none; border: 1px solid var(--ink); border-radius: var(--radius); cursor: pointer; font-family: var(--font-sans); background: none; transition: background 0.2s, color 0.2s; }
+.btn { display: inline-flex; align-items: center; gap: 0.6rem; padding: 0.75rem 1.3rem; text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.78rem; font-weight: 600; text-decoration: none; border: 1px solid var(--ink); border-radius: var(--radius); cursor: pointer; font-family: var(--font-belle), cursive; text-transform: none; letter-spacing: 0.02em; font-size: 1.15rem; font-weight: 400; background: none; transition: background 0.2s, color 0.2s; }
 .btn-light { background: var(--paper); border-color: var(--paper); color: var(--ink); }
 .btn-light:hover { background: #fff; }
 .btn-outline:hover, .btn-dark { background: var(--ink); color: var(--paper); }
