@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import Sketch from "@/components/Sketch";
-import { site, allCities } from "@/lib/content";
+import { allCities } from "@/lib/content";
 import { readParams } from "@/lib/params";
 import { pageMeta } from "@/lib/meta";
 import { tr } from "@/lib/i18n";
@@ -13,17 +13,17 @@ export default async function About({ params }: { params: Promise<{ locale: stri
   const pages = allCities().flatMap(({ country, city }) => city.places.map((place) => ({ country, city, place })));
   return (
     <div className="page">
-      <section className="two-col journal-story-layout" id="my-story">
-        <div className="polaroid tilt-l"><Image src="/images/journal-sketch.webp" alt="Dessin de carnet représentant une voyageuse avec son sac à dos et sa valise" width={620} height={827} className="personal-photo" /></div>
-        <div>
-          <header className="page-head left">
-            <span className="eyebrow">{t.home.storyEyebrow}</span>
-            <h1>{t.sketchbook.title}</h1>
-            <h2 className="hand big">{t.sketchbook.storyTitle}</h2>
-          </header>
-          <div className="story">
-            {t.sketchbook.story.map((paragraph, i) => <p key={i}>{paragraph}</p>)}
+      <section className="journal-story-layout" id="my-story">
+        <header className="page-head left">
+          <span className="eyebrow">{t.home.storyEyebrow}</span>
+          <h1>{t.sketchbook.title}</h1>
+          <h2 className="hand big">{t.sketchbook.storyTitle}</h2>
+        </header>
+        <div className="story journal-story-copy">
+          <div className="polaroid tilt-l journal-story-photo">
+            <Image src="/images/journal-sketch.webp" alt="Dessin de carnet représentant une voyageuse avec son sac à dos et sa valise" width={620} height={827} className="personal-photo" />
           </div>
+          {t.sketchbook.story.map((paragraph, i) => <p key={i}>{paragraph}</p>)}
         </div>
       </section>
 
@@ -48,7 +48,6 @@ export default async function About({ params }: { params: Promise<{ locale: stri
           ))}
         </div>
       </section>
-
     </div>
   );
 }
