@@ -13,7 +13,7 @@ export default async function About({ params }: { params: Promise<{ locale: stri
   const pages = allCities().flatMap(({ country, city }) => city.places.map((place) => ({ country, city, place })));
   return (
     <div className="page">
-      <section className="two-col" id="my-story">
+      <section className="two-col journal-story-layout" id="my-story">
         <div className="polaroid tilt-l"><Image src="/images/journal-sketch.webp" alt="Dessin de carnet représentant une voyageuse avec son sac à dos et sa valise" width={620} height={827} className="personal-photo" /></div>
         <div>
           <header className="page-head left">
