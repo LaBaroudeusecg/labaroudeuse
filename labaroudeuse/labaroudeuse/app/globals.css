@@ -599,3 +599,43 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Let the long travel-journal story flow naturally around its illustration. */
+.journal-story-layout {
+  display: block;
+  max-width: 980px;
+  margin: 0 auto 3.5rem;
+}
+.journal-story-layout > .page-head {
+  max-width: none;
+  margin: 0 0 1.5rem;
+}
+.journal-story-copy {
+  display: flow-root;
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+.journal-story-photo {
+  float: left;
+  width: min(28%, 220px);
+  margin: 0.35rem 2rem 1rem 0;
+  padding: 0.55rem 0.55rem 1rem;
+}
+.journal-story-photo .personal-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+}
+.journal-story-copy p {
+  margin-bottom: 1.15rem;
+}
+@media (max-width: 620px) {
+  .journal-story-photo {
+    float: none;
+    width: min(190px, 60%);
+    margin: 0 auto 1.5rem;
+  }
+}
