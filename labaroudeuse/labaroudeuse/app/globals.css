@@ -554,3 +554,47 @@ body {
     justify-self: center;
   }
 }
+
+
+/* Keep the two personal-story layouts side by side on tablets and computers. */
+@media (min-width: 621px) {
+  .story-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(150px, 210px);
+    align-items: center;
+    gap: clamp(1.5rem, 4vw, 3rem);
+  }
+  .story-intro-copy {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .story-intro-art {
+    grid-column: 2;
+    grid-row: 1;
+    width: 100%;
+    max-width: 210px;
+  }
+  .journal-story-layout {
+    display: grid;
+    grid-template-columns: minmax(150px, 210px) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(1.5rem, 4vw, 3rem);
+  }
+  .journal-story-layout > .polaroid {
+    grid-column: 1;
+    grid-row: 1;
+    width: 100%;
+    max-width: 210px;
+  }
+  .journal-story-layout > div:not(.polaroid) {
+    grid-column: 2;
+    grid-row: 1;
+    min-width: 0;
+  }
+}
+@media (max-width: 620px) {
+  .story-intro,
+  .journal-story-layout {
+    grid-template-columns: 1fr;
+  }
+}
