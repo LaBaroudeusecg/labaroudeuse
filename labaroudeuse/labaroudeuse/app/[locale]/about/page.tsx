@@ -19,11 +19,13 @@ export default async function About({ params }: { params: Promise<{ locale: stri
           <h1>{t.sketchbook.title}</h1>
           <h2 className="hand big">{t.sketchbook.storyTitle}</h2>
         </header>
-        <div className="story journal-story-copy">
-          <div className="polaroid tilt-l journal-story-photo">
-            <Image src="/images/journal-sketch.webp" alt="Dessin de carnet représentant une voyageuse avec son sac à dos et sa valise" width={620} height={827} className="personal-photo" />
+        <div className="journal-story-paper">
+          <div className="story journal-story-copy">
+            <div className="polaroid tilt-l journal-story-photo">
+              <Image src="/images/journal-sketch.webp" alt="Dessin de carnet représentant une voyageuse avec son sac à dos et sa valise" width={620} height={827} className="personal-photo" />
+            </div>
+            {t.sketchbook.story.map((paragraph, i) => <p key={i}>{paragraph}</p>)}
           </div>
-          {t.sketchbook.story.map((paragraph, i) => <p key={i}>{paragraph}</p>)}
         </div>
       </section>
 
