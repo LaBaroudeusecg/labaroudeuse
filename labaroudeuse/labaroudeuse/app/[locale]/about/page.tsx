@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import Sketch from "@/components/Sketch";
 import { site, allCities } from "@/lib/content";
 import { readParams } from "@/lib/params";
@@ -13,7 +14,7 @@ export default async function About({ params }: { params: Promise<{ locale: stri
   return (
     <div className="page">
       <section className="two-col" id="my-story">
-        <div className="polaroid tilt-l"><Sketch seed="about" image="" label={site.brand} sublabel={site.signature} /></div>
+        <div className="polaroid tilt-l"><Image src="/images/journal-sketch.webp" alt="Dessin de carnet représentant une voyageuse avec son sac à dos et sa valise" width={620} height={827} className="personal-photo" /></div>
         <div>
           <header className="page-head left">
             <span className="eyebrow">{t.home.storyEyebrow}</span>
