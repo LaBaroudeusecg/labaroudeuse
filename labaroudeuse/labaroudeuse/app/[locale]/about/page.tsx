@@ -22,7 +22,7 @@ export default async function About({ params }: { params: Promise<{ locale: stri
         <div className="journal-story-paper">
           <div className="story journal-story-copy">
             <div className="polaroid tilt-l journal-story-photo">
-              <Image src="/images/journal-sketch.webp" alt="Dessin de carnet représentant une voyageuse avec son sac à dos et sa valise" width={620} height={827} className="personal-photo" unoptimized />
+              <img src="/images/journal-sketch.webp" alt="Dessin de carnet représentant une voyageuse avec son sac à dos et sa valise" width={620} height={827} className="personal-photo" loading="eager" />
             </div>
             {t.sketchbook.story.map((paragraph, i) => <p key={i}>{paragraph}</p>)}
           </div>
