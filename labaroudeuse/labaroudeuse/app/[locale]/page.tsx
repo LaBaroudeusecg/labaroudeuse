@@ -36,7 +36,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <section className="story-intro paper">
         <div className="story-intro-art">
           <div className="polaroid tilt-l">
-            <Sketch seed="about" label={t.home.storyEyebrow} sublabel="laBaroudeuse.cg" />
+            <Image src="/images/map-making.webp" alt="En train de dessiner et compléter une grande carte de voyage" width={620} height={827} className="personal-photo" />
           </div>
         </div>
         <div className="story-intro-copy">
